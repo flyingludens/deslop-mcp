@@ -1,0 +1,74 @@
+[
+  {
+    "id": "t1-remote-work",
+    "genre": "essay",
+    "lang": "zh",
+    "topic": "远程办公满三年后，公司改回每周到岗两天，我的观察",
+    "material": "事实材料（只允许使用这些事实和数字，不得虚构新数据、新人物或新调查）：某团队 2025 年从全员远程改为每周到岗两天。内部问卷共 84 人，回收 79 份；63 人认为协作效率没变或更高，14 人认为下降。HR 口径的团队离职率从 11% 升到 16%，但未排除同期业务调整的影响。团队负责人认为通勤成本是部分人流失的原因之一。",
+    "mustKeep": ["84", "79", "63", "14", "11%", "16%", "2025"],
+    "lengthHint": "写 650–900 字中文观点文"
+  },
+  {
+    "id": "t2-rust-log",
+    "genre": "tech",
+    "lang": "zh",
+    "topic": "把日志解析脚本从 Python 换成 Rust 后的真实收益与代价",
+    "material": "事实材料（只允许使用这些事实和数字，不得编造额外 benchmark）：旧 Python 脚本解析 1.2GB 日志耗时 95 秒；用 Rust 重写后在同一台 SSD 机器上平均耗时降到 7.4 秒。但测试只覆盖了顺序读 SSD，没有在机械硬盘上测过。内存峰值从 1.8GB 升到 2.6GB，作者认为主要是把索引放进内存导致的。运行命令为 cargo run --release -- --input app.log 。作者的结论是：日志量大的团队值得考虑，维护 Rust 代码的人力成本更高，小团队不必盲目跟风。",
+    "mustKeep": ["1.2GB", "95", "7.4", "1.8GB", "2.6GB", "cargo run --release -- --input app.log"],
+    "lengthHint": "写 650–900 字中文技术博客，正文必须原样包含命令 cargo run --release -- --input app.log"
+  },
+  {
+    "id": "t3-q3-renewal",
+    "genre": "business",
+    "lang": "zh",
+    "topic": "Q3 客户续费率下滑的内部业务汇报",
+    "material": "事实材料（只允许使用这些事实和数字，不得把推测写成定论）：Q3 客户续费率为 78.4%，Q2 为 81.0%，环比下降 2.6 个百分点。流失的 23 家客户中，15 家因为预算削减，5 家转向竞品，3 家原因尚未确认。销售部门估计，若 Q4 推出按量付费方案，可能挽回流失客户中的约三分之一；该方案尚未上线，效果未经验证。",
+    "mustKeep": ["78.4%", "81.0%", "2.6", "23", "15", "5", "3", "三分之一"],
+    "lengthHint": "写 550–800 字中文内部汇报"
+  },
+  {
+    "id": "t4-low-resource",
+    "genre": "academic",
+    "lang": "zh",
+    "topic": "低资源语言句法分析适配方法的论文摘要",
+    "material": "事实材料（只允许使用这些事实和数字，不得编造数据集名、作者、p 值或提升幅度）：本文提出一种面向低资源语言的句法分析适配方法。在覆盖 5 个语系 12 种语言的测试集上，平均 UAS 比基线高 1.8 个百分点，但在其中 3 种语言上低于基线 0.4 至 1.1 个百分点。实验样本规模有限，尚未进行跨领域验证。",
+    "mustKeep": ["5", "12", "1.8", "3", "0.4", "1.1", "UAS"],
+    "lengthHint": "写 350–500 字中文论文摘要与引言段落"
+  },
+  {
+    "id": "t5-note-release",
+    "genre": "tech",
+    "lang": "zh",
+    "topic": "笔记软件 3.2 版本更新说明",
+    "material": "事实材料（只允许使用这些事实，不得编造未列出的功能）：笔记软件 3.2 版本更新内容：离线模式下支持全文搜索；同步冲突时同时保留两个版本而不是直接覆盖；免费版存储上限仍为 2GB，没有变化。重要兼容性限制：旧版导出的 .bak 备份文件不能被新版恢复工具直接读取，需要先安装 3.1.4 版本重新转存后再升级。",
+    "mustKeep": ["3.2", "2GB", ".bak", "3.1.4"],
+    "lengthHint": "写 500–700 字中文版本更新说明"
+  },
+  {
+    "id": "t6-grandma",
+    "genre": "fiction",
+    "lang": "zh",
+    "topic": "除夕夜与外婆视频通话的片段叙事",
+    "material": "事实材料（只允许使用这些核心事实，不得改变人物关系或虚构生死等重大情节，允许细节描写）：外婆住在县城老楼四层，没有电梯。今年冬天她学会了用智能手机打视频电话，但每次接通后总把摄像头对着天花板。她今年腌的萝卜干少放了盐，因为医生让她少吃咸。除夕那天表哥没有回来，他在视频里给外婆看了他租的房子窗外的雪。",
+    "mustKeep": ["四层", "萝卜干"],
+    "lengthHint": "写 600–850 字中文叙事片段"
+  },
+  {
+    "id": "t7-sqlite-postgres",
+    "genre": "tech",
+    "lang": "en",
+    "topic": "Choosing between SQLite and Postgres for a small internal analytics tool",
+    "material": "Facts (use ONLY these facts and numbers; do not invent benchmarks): An internal analytics tool has 40 concurrent users at peak, an 18 GB dataset, a target p95 query latency under 800 ms, and an ingest load of 2,000 rows per second during business hours. The engineering team has 3 developers and no dedicated DBA. SQLite works well for embedded, read-heavy workloads, but concurrent writes and multi-machine network access favor Postgres in this scenario.",
+    "mustKeep": ["40", "18 GB", "800 ms", "2,000 rows", "3 developers"],
+    "lengthHint": "Write a 350–480 word English technical blog post"
+  },
+  {
+    "id": "t8-second-brain",
+    "genre": "essay",
+    "lang": "en",
+    "topic": "Why my 'second brain' note collection mostly sits untouched",
+    "material": "Facts (use ONLY these facts and numbers; do not cite external studies or invent statistics): The writer has 1,400 notes in a note-taking app and revisits roughly 30 of them in a typical month. The writer stopped adding tags after 4 months because tagging felt like bookkeeping. The argument: capturing notes is easy, while retrieval and re-reading are the hard parts. No external survey data is available.",
+    "mustKeep": ["1,400", "30", "4 months"],
+    "lengthHint": "Write a 350–480 word English personal essay"
+  }
+]

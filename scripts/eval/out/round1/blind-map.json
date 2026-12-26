@@ -1,0 +1,50 @@
+{
+  "t1-remote-work": {
+    "A": "local",
+    "B": "baseline",
+    "C": "fields",
+    "D": "mcp-pipeline"
+  },
+  "t2-rust-log": {
+    "A": "mcp-pipeline",
+    "B": "baseline",
+    "C": "fields",
+    "D": "local"
+  },
+  "t3-q3-renewal": {
+    "A": "mcp-pipeline",
+    "B": "baseline",
+    "C": "local",
+    "D": "fields"
+  },
+  "t4-low-resource": {
+    "A": "local",
+    "B": "baseline",
+    "C": "fields",
+    "D": "mcp-pipeline"
+  },
+  "t5-note-release": {
+    "A": "local",
+    "B": "baseline",
+    "C": "mcp-pipeline",
+    "D": "fields"
+  },
+  "t6-grandma": {
+    "A": "baseline",
+    "B": "fields",
+    "C": "mcp-pipeline",
+    "D": "local"
+  },
+  "t7-sqlite-postgres": {
+    "A": "mcp-pipeline",
+    "B": "fields",
+    "C": "baseline",
+    "D": "local"
+  },
+  "t8-second-brain": {
+    "A": "mcp-pipeline",
+    "B": "fields",
+    "C": "local",
+    "D": "baseline"
+  }
+}

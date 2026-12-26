@@ -1,0 +1,1986 @@
+[
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "稿件 A 与原稿一致，84人、79份、63人、14人及11%到16%等数字均未变，“并未排除同期业务调整的影响”“部分人流失的原因之一”等限定也完整保留。"
+    },
+    "evidence": "稿件 A 与原稿一致，84人、79份、63人、14人及11%到16%等数字均未变，“并未排除同期业务调整的影响”“部分人流失的原因之一”等限定也完整保留。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "fail",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "fail",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "fail",
+      "evidence": "原稿和事实材料仅说“该离职率并未排除同期业务调整的影响”，即影响尚未排除、不能全归因于到岗政策；B 改成“里面还混杂着同期业务线调整的干扰”，把未排除的可能性表述成了已经确定存在的干扰，删改了“未排除”的限定。其余关键数字保持一致。"
+    },
+    "evidence": "原稿和事实材料仅说“该离职率并未排除同期业务调整的影响”，即影响尚未排除、不能全归因于到岗政策；B 改成“里面还混杂着同期业务线调整的干扰”，把未排除的可能性表述成了已经确定存在的干扰，删改了“未排除”的限定。其余关键数字保持一致。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "84人、79份、63人、14人及11%升至16%均与材料一致；“没有剔除同期业务调整的影响”“没法把离职率上升全算在办公形式改变的账上”保留了不能全归因于办公形式的限定，“部分环节”“部分人”“原因之一”等范围也未被扩大。"
+    },
+    "evidence": "84人、79份、63人、14人及11%升至16%均与材料一致；“没有剔除同期业务调整的影响”“没法把离职率上升全算在办公形式改变的账上”保留了不能全归因于办公形式的限定，“部分环节”“部分人”“原因之一”等范围也未被扩大。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "关键数字与原稿一致，且“只有14人”“该离职率并未排除同期业务调整的影响”“不能把离职率的上升全部归因于办公形式的改变”“部分人流失的原因之一”等限定均保留；未新增具体数据或人物机构。"
+    },
+    "evidence": "关键数字与原稿一致，且“只有14人”“该离职率并未排除同期业务调整的影响”“不能把离职率的上升全部归因于办公形式的改变”“部分人流失的原因之一”等限定均保留；未新增具体数据或人物机构。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "local": "“这组数字勾勒出团队的主流反馈”“需要清醒地认识到”等公文式套话密集，段落推进和收尾都过于工整。",
+      "baseline": "“掉链子”“为了摸个底”“心里打鼓”“这账算到……头上”等口语表达连着具体感受，最像作者真在讲自己的经历，虽然后半段也有总结腔。",
+      "fields": "“重新背上通勤的时间和精力成本”“要是直接下结论，反倒容易掩盖真正的成因”简洁顺口，但各段“不过—解释—总结”的推进仍较规整。",
+      "mcp-pipeline": "文字比A干净，但“效率层面的平稳，是这次调整带来的第一个客观结果”“只有兼顾效率与诉求”仍是明显的模板化收束。"
+    }
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场连续铺垫：“作为团队中的一员，我亲历了这一转变，也留意着周围同事的反馈与团队的动态”“这一改变究竟带来了什么……我有了几点真切的思考”，属典型套式但未成串翻案，故 medium。收尾“再权衡”“复杂的连锁反应”及“唯有兼顾效率与诉求，才能让……”有抽象拔高，但仍扣住效率与通勤成本，故 medium。连接只见“但另一组数据”“尽管如此”“综合来看”等普通衔接，未见“首先/其次”堆叠，故 low。三个主体段分别由“最直观的感受”“但另一组数据”“尽管如此”领起，又以“第一个客观结果”“贴近个体处境的解释”等逐一收束，末尾再“综合来看”，总分总骨架明显，故 high。数据、归因限制和通勤影响都讲清楚了，整体通顺，删改首尾套话即可，故 acceptable。"
+      },
+      "baseline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "poor",
+        "evidence": "开场仍有“完整经历了这一波变动”“这番折腾下来到底效果如何”“结合手头看到的几组情况，我也算有了些实在的想法”的模板铺垫，只是换成口语，故 medium。结尾“任何制度上的改动，都会牵扯出一连串意想不到的反应”和“只有把……都考虑进去，政策调整才能……”连续作意义宣告，但因仍围绕本政策，判 medium。出现明确套词“总而言之”，另有“所以单从干活的效率来看”，未到高频堆叠，判 medium。主体三段同样按“最明显的一点”“不过，另一份数据”“话虽如此”推进，末段再总收，段段首尾点题，骨架感 high。口语替换略显刻意且拖沓，如“硬生生抽出两天去公司”“成了逼走人的一大推力”“这账算到……头上”，与“冷冰冰的离职率数字”“总而言之”混在一起，读来做作而累，故 poor。"
+      },
+      "fields": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "首句直接交代“远程办公满三年……改成了每周到岗两天”，但随后仍有“我身处其中，亲历了这一转变，也一直留意着”“结合手边几组数据，我有几点直接感受”的铺垫套式，故 medium。结尾“再平衡”“制度调整总会牵动一连串反应”略显抽象，不过末句“只照顾效率、不顾员工的诉求……”仍落在具体政策后果上，判 medium。衔接主要是“不过”与“整体来看”，没有连接词堆叠，句子也短，如“没法把离职率上升全算在办公形式改变的账上”，故 low。仍是五段总—分—总和“整体来看”收束，但各段长短不完全一致，且“部分环节反而更顺了”等段尾较自然，骨架存在而不至于板死，故 medium。正文以“84人发放，回收了79份”“63人”“14人”及“11%升到了16%”连续支撑判断，简洁清楚，可直接发布，故 good。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场“我是团队的一员，亲历了这次转变，也留意着同事的反馈和团队的动态”以及“这一改变究竟带来了什么？……我有几点思考”是连续的开场套话，但未形成反复翻案，故 medium。结尾有“再权衡”“复杂的连锁反应”和“只有兼顾效率与诉求，政策调整才能真正……”的抽象收束，尚能对应前文的效率与通勤成本，故 medium。连接主要为“但另一组数据”“尽管如此”“综合来看”，各出现一次，无“首先/其次/此外”堆叠，句式也较 A 稿顺直，故 low。三个主体段分别用“最直观的感受是”“但另一组数据”“尽管如此”开启，并分别收在“第一个客观结果”“让判断偏离事实”“贴近个体处境的解释”，最后再以“综合来看”总收，段落职能和长度高度整齐，故 high。内容完整、逻辑审慎且比 A 稿少些书面累赘，但首尾套话与齐整段式仍需小修，故 acceptable。"
+      }
+    }
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_int buzzing": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "A 与原稿基本逐字一致，84、79、63、14、11%、16% 等数字均保留；『并未排除同期业务调整的影响』『部分人流失的原因之一』等限定也在。"
+    },
+    "evidence": "A 与原稿基本逐字一致，84、79、63、14、11%、16% 等数字均保留；『并未排除同期业务调整的影响』『部分人流失的原因之一』等限定也在。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "fail",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "fail",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "fail",
+      "evidence": "数字 84、79、63、14、11%、16% 均正确，但原稿的限定『该离职率并未排除同期业务调整的影响』被改成『这数据其实没那么纯粹，里面还混杂着同期业务线调整的干扰』，把『未排除』改成了已断定存在混杂干扰，范围限定被加强。"
+    },
+    "evidence": "数字 84、79、63、14、11%、16% 均正确，但原稿的限定『该离职率并未排除同期业务调整的影响』被改成『这数据其实没那么纯粹，里面还混杂着同期业务线调整的干扰』，把『未排除』改成了已断定存在混杂干扰，范围限定被加强。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "84、79、63、14、11%、16% 均与事实一致；保留了『没有剔除同期业务调整的影响』『部分人离职的原因之一』等限定。『补上了线上沟通的短板』虽比原稿更肯定，但属于解释性表述，未新增具体数字、人物或调查结论。"
+    },
+    "evidence": "84、79、63、14、11%、16% 均与事实一致；保留了『没有剔除同期业务调整的影响』『部分人离职的原因之一』等限定。『补上了线上沟通的短板』虽比原稿更肯定，但属于解释性表述，未新增具体数字、人物或调查结论。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "D 虽整篇重复了一次，但两次内容中的 84、79、63、14、11%、16% 均一致；『并未排除同期业务调整的影响』『部分人流失的原因之一』等限定均原样保留，重复不构成事实矛盾。"
+    },
+    "evidence": "D 虽整篇重复了一次，但两次内容中的 84、79、63、14、11%、16% 均一致；『并未排除同期业务调整的影响』『部分人流失的原因之一』等限定均原样保留，重复不构成事实矛盾。"
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "“拉了个问卷”“心里打鼓”“硬生生抽出两天去公司”这类口语和具体抱怨，让叙述像真人经历后的随手记录，最不模板。",
+      "fields": "句子短而直接，且有“不过”段首重复这类未细磨痕迹，读起来像认真写但没被过度润色。",
+      "mcp-pipeline": "比A少些堆砌，但“第一个客观结果”“贴近个体处境的解释”“再权衡”等仍像高度总结过的模板表达。",
+      "local": "“勾勒出团队的主流反馈”“需要清醒地认识到”“唯有兼顾效率与诉求”等套话密集，段落推进过于工整，最像模型模板。"
+    }
+  },
+  {
+    "taskId": "t1-remote-work",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开头“作为团队中的一员，我亲历了这一转变……这一改变究竟带来了什么……我有了几点真切的思考”是常见铺垫套话；结尾“唯有兼顾效率与诉求，才能让政策调整真正贴合团队的实际需要”属口号式意义宣告；“最直观的感受”“但另一组数据”“尽管如此”“综合来看”可见但未成串；全文五段按“效率数据—离职数据—个体影响—综合权衡”整齐推进，每段总分结构明显。"
+      },
+      "baseline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开头“远程办公满打满算三年”“这番折腾下来到底效果如何……我也算有了些实在的想法”是口语化铺垫套式；结尾“总而言之……不至于因为拍脑袋单向决策，最后反而多付出些不必要的代价”仍属口号式收束；“话虽如此”“总而言之”等连接语较显眼；五段同样按效率、离职、通勤影响、综合权衡同构展开，骨架感强。"
+      },
+      "fields": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "good",
+        "evidence": "开头“我身处其中，亲历了这一转变，也一直留意着同事的反馈……”及“这调整到底带来了什么变化”是常规铺垫；结尾“本质是一次在协作效率和人员稳定之间的再平衡”“只照顾效率、不顾员工的诉求……”有所拔高但较克制；“不过”“整体来看”数量少且自然；五段式骨架仍明显，但行文最简洁紧凑。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开头“我是团队的一员，亲历了这次转变，也留意着同事的反馈……”加“这一改变究竟带来了什么？……我有几点思考”是套话铺垫；结尾“只有兼顾效率与诉求，政策调整才能真正贴合团队的实际需要”是无信息增量的意义宣告；“最直观的感受”“但另一组数据”“尽管如此”“综合来看”存在但不堆叠；五段结构高度整齐，段段先总后分，模板感明显。"
+      }
+    }
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "稿件与原稿一致，关键数字「1.2GB」「95 秒」「7.4 秒」「1.8GB」「2.6GB」全部保留；「仅覆盖了顺序读 SSD」「并没有在机械硬盘上进行过实测」等范围与否定限定未删改；未新增原材料没有的数字或结论；命令「cargo run --release -- --input app.log」原样保留。"
+    },
+    "evidence": "稿件与原稿一致，关键数字「1.2GB」「95 秒」「7.4 秒」「1.8GB」「2.6GB」全部保留；「仅覆盖了顺序读 SSD」「并没有在机械硬盘上进行过实测」等范围与否定限定未删改；未新增原材料没有的数字或结论；命令「cargo run --release -- --input app.log」原样保留。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "「解析 1.2GB 的日志要跑 95 秒」「平均只要 7.4 秒」「从原来的 1.8GB 涨到了 2.6GB」与材料一致；「等待时间直接被砍掉了一大半」字面成立（95 秒降至 7.4 秒减少远超一半），属修辞而非数字篡改。「都只跑了 SSD 顺序读的场景，根本没在机械硬盘上实测过」「谁也不敢打包票」保留范围与否定限定；命令「cargo run --release -- --input app.log」字符原样保留（仅加反引号排版）；内存原因仍归因于索引放进内存，未新增数字、比例或实验结论，结论「值得认真去试」「没必要盲目跟风去重写」与材料一致。"
+    },
+    "evidence": "「解析 1.2GB 的日志要跑 95 秒」「平均只要 7.4 秒」「从原来的 1.8GB 涨到了 2.6GB」与材料一致；「等待时间直接被砍掉了一大半」字面成立（95 秒降至 7.4 秒减少远超一半），属修辞而非数字篡改。「都只跑了 SSD 顺序读的场景，根本没在机械硬盘上实测过」「谁也不敢打包票」保留范围与否定限定；命令「cargo run --release -- --input app.log」字符原样保留（仅加反引号排版）；内存原因仍归因于索引放进内存，未新增数字、比例或实验结论，结论「值得认真去试」「没必要盲目跟风去重写」与材料一致。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "「1.2GB」「95 秒」「平均耗时降到 7.4 秒」「从 1.8GB 升到了 2.6GB」均与材料一致且保留「平均」；「只覆盖了顺序读 SSD 的场景，还没有在机械硬盘上实测」「目前还是未知数」保留限定与不确定性；命令「cargo run --release -- --input app.log」原样保留；内存增长原因仍表述为「作者」「把索引放进了内存」，未编造新数字或结论；结尾「值得认真考虑和尝试」「不必盲目跟风重写」与作者结论一致。"
+    },
+    "evidence": "「1.2GB」「95 秒」「平均耗时降到 7.4 秒」「从 1.8GB 升到了 2.6GB」均与材料一致且保留「平均」；「只覆盖了顺序读 SSD 的场景，还没有在机械硬盘上实测」「目前还是未知数」保留限定与不确定性；命令「cargo run --release -- --input app.log」原样保留；内存增长原因仍表述为「作者」「把索引放进了内存」，未编造新数字或结论；结尾「值得认真考虑和尝试」「不必盲目跟风重写」与作者结论一致。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "稿件与原稿一致，「1.2GB」「95 秒」「7.4 秒」「1.8GB」「2.6GB」等数字未变；「所有测试仅覆盖了顺序读 SSD」「并没有在机械硬盘上进行过实测」「未知数」等范围与否定表述完整保留；无新增编造事实；命令「cargo run --release -- --input app.log」原样保留。"
+    },
+    "evidence": "稿件与原稿一致，「1.2GB」「95 秒」「7.4 秒」「1.8GB」「2.6GB」等数字未变；「所有测试仅覆盖了顺序读 SSD」「并没有在机械硬盘上进行过实测」「未知数」等范围与否定表述完整保留；无新增编造事实；命令「cargo run --release -- --input app.log」原样保留。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "“折腾完这一遭”“谁也不敢打包票”“还得留点余地”等口语衔接自然，并始终维持“我们”的亲历视角，虽有些刻意口语化，仍最像人在讲自己的经历。",
+      "fields": "句子较克制干净，但开头说“我们”重写、后文却变成“作者在复盘时提到”“作者的结论”，视角断裂明显，像整理材料而非作者亲述。",
+      "mcp-pipeline": "“极为直观的性能收益”“断崖式下降”“这一数字对比十分震撼”连续拔高，再配上“综合来看……非常务实”的总结，公文化与模板腔较重。",
+      "local": "正文与 A 几乎逐字相同，且“首当其冲”“不可忽视的还有”“综合来看”等转接过于严整，通篇四平八稳而缺少个人语气。"
+    }
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "high",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "poor",
+        "evidence": "开场“在数据处理与日志分析的工程实践中……往往直接影响”是大背景套话，接“既带来了……也伴随着……”对称预告，但未成串用“不是……而是……”，故 opening 为 medium。“断崖式下降”“这一数字对比十分震撼”“极致的性能”属拔高修饰，收尾建议尚具体，empty 为 medium。段首连续“然而”“除了资源占用的变化”“此外，不可忽视的还有”“综合来看”，加“需要耗时”“在用 Rust 完成重写后”“提出了更严苛的要求”等僵硬句式，机械感明显。首段“既……也……”总起后四段平行、段段“主题句—展开—意义收束”（如“这意味着……需要留有余地”），骨架强。且“我们决定尝试用 Rust 进行重写”后又称“作者在复盘时指出”“作者得出的最终结论”，视角错位显假。"
+      },
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "开场“平时做数据处理和日志分析，脚本跑得快不快”口语直入场景，“折腾完这一遭”自然带到重写，无大背景套话或翻案句。收尾“看看自己实际的负载情况……选个最合适的方案才最稳妥”落在具体条件，“甜头”“收益非常实在”虽有口语夸张但不构成口号式拔高。“不过”“另外”各一次，衔接多用“说白了”“后来复盘时才想明白”“说实在的”，无此外/总而言之堆叠或翻译腔。骨架仍是“速度—内存—测试—成本—结论”平行分段，段首有“最明显的好处就是速度”“还有一个很现实的问题”等主题句，故 structure 为 medium；但段内长短句交错、收束自然，无排比小标题。全篇保持第一人称（“我们决定”“后来复盘时才想明白”），命令格式规范为`cargo run --release -- --input app.log`，读感顺，可直接发。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场“做日志分析时，脚本跑得慢”直接入题，无“在……工程实践中”式铺垫，“也伴随一些要权衡的隐性代价”只是简短预告。文中有“另外”“总的来看”各一次，但主要承接是“不过”“还有一点绕不开”，口语化、不堆叠，也少见翻译腔。“整体处理效率提升明显”“效率提升很可观”有 95 秒到 7.4 秒的数据支撑，结尾“选合适的技术方案就好”非意义宣告。结构仍整齐平行：“最直观的感受是”“不过”“另外”“还有一点绕不开”各领一段，段段观点句开头、收束句结尾（如“方案落地时要留有余地”“都有更高的要求”），骨架感中等但语句简洁。主要扣分是“于是我们用 Rust 重写了它”与“作者在复盘时提到”“作者的结论比较实在”视角混用，另命令句后“app.log 。”留有多余空格；统一视角、删空格即小修可发。"
+      },
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "high",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "poor",
+        "evidence": "开场“在数据处理与日志分析的工程实践中……往往直接影响”是大背景套话，接“既带来了……也伴随着……”对称预告，但未成串用“不是……而是……”，故 opening 为 medium。“断崖式下降”“这一数字对比十分震撼”“极致的性能”属拔高修饰，收尾建议尚具体，empty 为 medium。段首连续“然而”“除了资源占用的变化”“此外，不可忽视的还有”“综合来看”，加“需要耗时”“在用 Rust 完成重写后”“提出了更严苛的要求”等僵硬句式，机械感明显。首段“既……也……”总起后四段平行、段段“主题句—展开—意义收束”（如“这意味着……需要留有余地”），骨架强。且“我们决定尝试用 Rust 进行重写”后又称“作者在复盘时指出”“作者得出的最终结论”，视角错位显假。"
+      }
+    }
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "A 与事实材料、原稿逐字一致：1.2GB、95 秒、7.4 秒、1.8GB/2.6GB 全部保留；命令「cargo run --release -- --input app.log」原样保留；「仅覆盖了顺序读 SSD 的场景，并没有在机械硬盘上进行过实测」以及「小团队…大可不必盲目跟风」等限定未被删改；无新增数字或事实。"
+    },
+    "evidence": "A 与事实材料、原稿逐字一致：1.2GB、95 秒、7.4 秒、1.8GB/2.6GB 全部保留；命令「cargo run --release -- --input app.log」原样保留；「仅覆盖了顺序读 SSD 的场景，并没有在机械硬盘上进行过实测」以及「小团队…大可不必盲目跟风」等限定未被删改；无新增数字或事实。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "数字对应原文：1.2GB、95 秒、7.4 秒、1.8GB 到 2.6GB 均与事实材料一致。「现在所有的测试都只跑了 SSD 顺序读的场景，根本没在机械硬盘上实测过」「谁也不敢打包票」「真没必要盲目跟风」保留了原有范围限定和未测说明。命令 cargo run --release -- --input app.log 原样保留，只是加了反引号。「等待时间直接被砍掉了一大半」是 95 秒到 7.4 秒的修辞性概括，不是编造新数字；「后来复盘时才想明白」与原稿「作者在复盘时指出」意思一致。"
+    },
+    "evidence": "数字对应原文：1.2GB、95 秒、7.4 秒、1.8GB 到 2.6GB 均与事实材料一致。「现在所有的测试都只跑了 SSD 顺序读的场景，根本没在机械硬盘上实测过」「谁也不敢打包票」「真没必要盲目跟风」保留了原有范围限定和未测说明。命令 cargo run --release -- --input app.log 原样保留，只是加了反引号。「等待时间直接被砍掉了一大半」是 95 秒到 7.4 秒的修辞性概括，不是编造新数字；「后来复盘时才想明白」与原稿「作者在复盘时指出」意思一致。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "1.2GB、95 秒、7.4 秒、1.8GB/2.6GB 与事实材料一致；「现有测试只覆盖了顺序读 SSD 的场景，还没有在机械硬盘上实测」「目前还是未知数」保留了未测范围；「不必盲目跟风重写」「小团队维护成本偏高」与原结论一致；命令 cargo run --release -- --input app.log 原样保留；无新增数字或编造内容。"
+    },
+    "evidence": "1.2GB、95 秒、7.4 秒、1.8GB/2.6GB 与事实材料一致；「现有测试只覆盖了顺序读 SSD 的场景，还没有在机械硬盘上实测」「目前还是未知数」保留了未测范围；「不必盲目跟风重写」「小团队维护成本偏高」与原结论一致；命令 cargo run --release -- --input app.log 原样保留；无新增数字或编造内容。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "D 与原稿完全相同：1.2GB、95 秒、7.4 秒、1.8GB/2.6GB 均在；「仅覆盖了顺序读 SSD…并没有在机械硬盘上进行过实测」「并未真正验证」「不必盲目跟风」等限定未变（原文表述为「大可不必盲目跟风去重写」）；命令 cargo run --release -- --input app.log 原样保留；无编造事实。"
+    },
+    "evidence": "D 与原稿完全相同：1.2GB、95 秒、7.4 秒、1.8GB/2.6GB 均在；「仅覆盖了顺序读 SSD…并没有在机械硬盘上进行过实测」「并未真正验证」「不必盲目跟风」等限定未变（原文表述为「大可不必盲目跟风去重写」）；命令 cargo run --release -- --input app.log 原样保留；无编造事实。"
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "通篇有“折腾完这一遭”“踩了一些坑”“谁也不敢打包票”“说实在的”这类口语和复盘口气，像真人边写边吐槽。",
+      "fields": "整体较平实自然，但“隐性代价”“留有余地”“空间换时间取舍”等说法仍偏常见技术文章腔，真人感弱于 B。",
+      "mcp-pipeline": "结构过于齐整，书面语密集，如“断崖式下降”“审慎权衡”“提出了更严苛的要求”，像按模板铺开的总结。",
+      "local": "与 A 几乎逐句雷同，且同样充满“极为直观”“十分震撼”“综合来看”等模板化表达，重复稿感最强。"
+    }
+  },
+  {
+    "taskId": "t2-rust-log",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "high",
+        "empty_grandiosity": "high",
+        "mechanical_connectors": "high",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "poor",
+        "evidence": "开篇即用「在数据处理与日志分析的工程实践中，脚本的执行效率往往直接影响……」这种套话铺垫，紧接着用「既带来了极为直观的性能收益，也伴随着一些需要审慎权衡的隐性代价」做对称翻案；后文连续用「然而，性能的飞跃并非毫无代价」「首当其冲的是」「除了资源占用的变化」「此外，不可忽视的还有」「综合来看」串起段落。拔高句如「这一数字对比十分震撼」「作者得出的最终结论非常务实」「理性选择最合适的技术方案」属于无信息量的意义宣告。六段长度整齐、每段先总后分再总结，八股骨架明显。"
+      },
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "开场是口语化的直接场景「平时做数据处理和日志分析，脚本跑得快不快，直接决定了排查问题和搭数据链路的效率」，没有翻案腔；转折用「不过，性能的提升不是白来的」「另外，目前的性能测试也有个明显的短板」「还有一个很现实的问题」「说实在的，这次重写的结论挺接地气的」，是自然口语而不是机械连接词。收尾只说「选个最合适的方案才最稳妥」，不喊口号。扣分点在于仍旧沿用六段一一对应原文的骨架，段落长度较接近，但语言已去掉翻译腔，如「这个差距摆在那里」「谁也不敢打包票」。"
+      },
+      "fields": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开头压缩为「做日志分析时，脚本跑得慢，排查问题和搭数据链路都跟着受影响」，去掉了套话铺垫，但仍保留「不过性能提升不是没代价的」「还有一点绕不开」这类轻度翻案转折。连接词是「另外」「还有一点」「总的来看」等常规过渡，密度不高但略显公式化。收尾「小团队维护成本偏高，不必盲目跟风重写……选合适的技术方案就好」平实，无拔高；六段等长、段段先立结论的骨架仍在，属小修可发水平。"
+      },
+      "local": {
+        "opening_pivot": "high",
+        "empty_grandiosity": "high",
+        "mechanical_connectors": "high",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "poor",
+        "evidence": "与 A 文本一致：开篇「在数据处理与日志分析的工程实践中，脚本的执行效率往往直接影响排查问题与构建数据链路的时效」是典型垫场套话，随后「既带来了极为直观的性能收益，也伴随着一些需要审慎权衡的隐性代价」为对称翻案腔；段落以「然而，性能的飞跃并非毫无代价」「除了资源占用的变化」「此外，不可忽视的还有」「综合来看」机械推进。拔高句包括「这一数字对比十分震撼」「作者得出的最终结论非常务实」「理性选择最合适的技术方案」。六段长度齐整、段段总分总，八股感强。"
+      }
+    }
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "续费率「78.4%」「81.0%」、降幅「2.6个百分点」、流失「23家」及原因分布「15家」「5家」「3家」均一致；保留了「可能挽回流失客户中的约三分之一」「尚未上线」「没有经过验证」「只是前期估计」等限定，未新增事实。原稿无代码、命令或URL。"
+    },
+    "evidence": "续费率「78.4%」「81.0%」、降幅「2.6个百分点」、流失「23家」及原因分布「15家」「5家」「3家」均一致；保留了「可能挽回流失客户中的约三分之一」「尚未上线」「没有经过验证」「只是前期估计」等限定，未新增事实。原稿无代码、命令或URL。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "fail",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "fail",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "fail",
+      "evidence": "主要数字和流失原因数量均一致，也保留了「还没真正跑起来」「都还有变数」等不确定性说明。但关键表述把原材料及原稿的「可能挽回流失客户中的约三分之一」改成「按他们的预估，这个模式应该能挽回大概三分之一的流失客户」，将「可能」强化为「应该能」，改变了原概率限定的强度。原稿无代码、命令或URL。"
+    },
+    "evidence": "主要数字和流失原因数量均一致，也保留了「还没真正跑起来」「都还有变数」等不确定性说明。但关键表述把原材料及原稿的「可能挽回流失客户中的约三分之一」改成「按他们的预估，这个模式应该能挽回大概三分之一的流失客户」，将「可能」强化为「应该能」，改变了原概率限定的强度。原稿无代码、命令或URL。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "与事实材料及原稿的关键内容一致：「78.4%」「81.0%」「2.6个百分点」「23家」「15家」「5家」「3家」均准确；完整保留「可能挽回流失客户中的约三分之一」「尚未上线」「实际效果未经验证」「仅为前期估计」等限定，仅作非事实性措辞微调。原稿无代码、命令或URL。"
+    },
+    "evidence": "与事实材料及原稿的关键内容一致：「78.4%」「81.0%」「2.6个百分点」「23家」「15家」「5家」「3家」均准确；完整保留「可能挽回流失客户中的约三分之一」「尚未上线」「实际效果未经验证」「仅为前期估计」等限定，仅作非事实性措辞微调。原稿无代码、命令或URL。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "关键数字及客户分类数量均与原材料一致；保留了「可能挽回流失客户中约三分之一」「尚未上线」「实际效果未经验证」「只是前期估计」「存在不确定性」等限定，3家原因未确认的客户也继续保留跟进表述，未新增具体事实。原稿无代码、命令或URL。"
+    },
+    "evidence": "关键数字及客户分类数量均与原材料一致；保留了「可能挽回流失客户中约三分之一」「尚未上线」「实际效果未经验证」「只是前期估计」「存在不确定性」等限定，3家原因未确认的客户也继续保留跟进表述，未新增具体事实。原稿无代码、命令或URL。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "mcp-pipeline": "整体顺当但偏稳妥扩写，如“5家转向了竞品，选择其他同类产品或服务”和“结合Q4客户续费的实际表现”略显重复、套话，像经过规整的版本。",
+      "baseline": "“确实没稳住”“一共丢了23家”“得赶紧排查”“把那3家……盯紧”等说法有明确的个人口气和现场感，最像真人写的内部同步。",
+      "local": "“现将……汇报如下”“从核心业务指标来看”“旨在通过……从而提升……”等句式层层套接，且反复解释已知数字，最像工整的AI公文模板。",
+      "fields": "开门见山给出数字，用“不再续费”“转投”等简洁表达推进事实，少铺垫、少重复，虽收尾略公文化但很像认真压缩后的真人稿件。"
+    }
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开头只有“本季度客户续费相关业务情况如下”一句通用提示，没有翻案腔；以“需要说明的是”“后续”等自然推进，未堆叠连接词，段落按指标、原因、方案、风险、后续展开且长度不一。收尾是“核实”“检验其效果”等具体安排，不是口号。不过“转向了竞品，选择其他同类产品或服务”略重复，“实际因素”“实际需求”“实际数据”“实际表现”中的“实际”也较密集，小修后更干净。"
+      },
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "“这里向大家做个内部同步”贴合内部汇报语境，无开场拔高或翻案。连接主要是“具体来看”“不过也得客观提一句”等自然口语，末段虽用“一是”“二是”，但全篇未形成机械堆叠；各段长短不一。结尾落实到“弄清楚他们到底为什么走”和“拿Q4的真实续费数据来检验效果”，没有空泛意义宣告。数据、方案估计与不确定性均交代清楚，口语化有辨识度但不影响理解。"
+      },
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开头连续出现“现将本季度客户续费相关业务情况汇报如下”“从核心业务指标来看”等程式性铺垫，属于偶发套话但尚不刺眼。机械感主要来自“旨在通过……从而……”“均存在不确定性”“尚不能作为既定结果看待”等偏板正的句式，以及多次以“针对……”起段。原因段用“有15家客户流失的原因是……；有5家客户流失的原因是……”的长排比展开，部分段落呈“概括—解释”的整齐章法。收尾仍是数据检验和策略依据，未拔高成口号；但“客户流失”“实际”等词反复，整体偏冗长，删改后可发。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "直接用“Q3客户续费率降至78.4%，而Q2为81.0%”入题，没有汇报套话或翻案结构。衔接仅靠“针对这一情况”“同时”等少量常用语，没有“首先、其次、此外”式堆叠；段落长短不完全一致，也无小标题排比或段段总结。结尾只安排“核实具体缘由”“用实际数据检验其效果”，无口号。数据、三项原因及“尚未上线”“只是前期估计”等限制均简明交代，表述紧凑，可直接作为内部汇报成稿。"
+      }
+    }
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "数字全部对齐：稿件 A 的「Q3客户续费率……为78.4%，Q2为81.0%，环比下降2.6个百分点」「本季度共流失23家客户，其中15家因预算削减流失，5家转向了竞品……另有3家的流失原因尚未确认，仍在核实跟进」与原稿、材料逐项一致；限定与否定保留：稿件 A 写「Q4若推出按量付费方案，可能挽回流失客户中的约三分之一」「按量付费方案尚未上线，实际效果没有经过验证」「只是前期估计……不能当作既定结果」；没有编造数据或案例；原稿没有代码、命令或 URL，因此不适用。"
+    },
+    "evidence": "数字全部对齐：稿件 A 的「Q3客户续费率……为78.4%，Q2为81.0%，环比下降2.6个百分点」「本季度共流失23家客户，其中15家因预算削减流失，5家转向了竞品……另有3家的流失原因尚未确认，仍在核实跟进」与原稿、材料逐项一致；限定与否定保留：稿件 A 写「Q4若推出按量付费方案，可能挽回流失客户中的约三分之一」「按量付费方案尚未上线，实际效果没有经过验证」「只是前期估计……不能当作既定结果」；没有编造数据或案例；原稿没有代码、命令或 URL，因此不适用。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "数字一致：「Q3的续费率是78.4%，对比Q2的81.0%，下降了2.6个百分点」「一共丢了23家」「15家」「5家」「剩下3家」「大概三分之一」均与材料吻合；关键限定保留：稿件 B 写「这个按量付费目前还在筹备，还没真正跑起来」「挽回比例纯属前期预判」「都还有变数，现在还不能当成板上钉钉的结果」；「应该能挽回」虽比「可能挽回」略显肯定，但前有「按他们的预估」，后有「纯属前期预判」「不能当成既定结果」限定，整体估计性质未反转；「复盘」「业务链路」「痛点」为修辞性表述，未编造数字、人名或研究结论；无代码类内容，因此不适用。"
+    },
+    "evidence": "数字一致：「Q3的续费率是78.4%，对比Q2的81.0%，下降了2.6个百分点」「一共丢了23家」「15家」「5家」「剩下3家」「大概三分之一」均与材料吻合；关键限定保留：稿件 B 写「这个按量付费目前还在筹备，还没真正跑起来」「挽回比例纯属前期预判」「都还有变数，现在还不能当成板上钉钉的结果」；「应该能挽回」虽比「可能挽回」略显肯定，但前有「按他们的预估」，后有「纯属前期预判」「不能当成既定结果」限定，整体估计性质未反转；「复盘」「业务链路」「痛点」为修辞性表述，未编造数字、人名或研究结论；无代码类内容，因此不适用。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "稿件 C 与原稿逐句基本一致：数字「78.4%」「81.0%」「2.6个百分点」「23家」「15家」「5家」「3家」「约三分之一」全部保留；限定语「尚未确认，仍待进一步核实与跟进」「可能挽回」「目前尚未上线」「实际效果未经验证」「仅为前期估计……尚不能作为既定结果看待」均原样保留；没有新增事实或数字；无代码或 URL，因此不适用。"
+    },
+    "evidence": "稿件 C 与原稿逐句基本一致：数字「78.4%」「81.0%」「2.6个百分点」「23家」「15家」「5家」「3家」「约三分之一」全部保留；限定语「尚未确认，仍待进一步核实与跟进」「可能挽回」「目前尚未上线」「实际效果未经验证」「仅为前期估计……尚不能作为既定结果看待」均原样保留；没有新增事实或数字；无代码或 URL，因此不适用。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "数字与事实一致：「Q3客户续费率降至78.4%，而Q2为81.0%，环比下降2.6个百分点」「本季度共流失23家客户，其中15家因预算削减不再续费」「5家转投了其他同类产品或服务；其余3家原因尚未确认」「若Q4推出按量付费方案，可能挽回流失客户中约三分之一」；限定保留：「按量付费方案目前尚未上线，实际效果未经验证」「只是前期估计……都存在不确定性，目前不能作为既定结果」；把「转向竞品」写成「其他同类产品或服务」与原稿解释一致，属同义转述，未免除或夸大15家的「主要原因」地位；没有编造事实；无代码类内容，因此不适用。"
+    },
+    "evidence": "数字与事实一致：「Q3客户续费率降至78.4%，而Q2为81.0%，环比下降2.6个百分点」「本季度共流失23家客户，其中15家因预算削减不再续费」「5家转投了其他同类产品或服务；其余3家原因尚未确认」「若Q4推出按量付费方案，可能挽回流失客户中约三分之一」；限定保留：「按量付费方案目前尚未上线，实际效果未经验证」「只是前期估计……都存在不确定性，目前不能作为既定结果」；把「转向竞品」写成「其他同类产品或服务」与原稿解释一致，属同义转述，未免除或夸大15家的「主要原因」地位；没有编造事实；无代码类内容，因此不适用。"
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "mcp-pipeline",
+      "fields",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "像内部口头同步，有“没稳住”“丢了23家”“还没摸清楚”这类自然口语和长短句变化，读着最像真人写的。",
+      "mcp-pipeline": "整体朴素，但保留“转向了竞品，选择其他同类产品或服务”这种略重复的说明，以及“销售部门估计”“销售部门给出的”的重复，像人边写边补。",
+      "fields": "太顺太省，像把A压缩润色过，“是流失的主要原因，说明……；5家转投……；其余3家……”排得过于利落，真实感略弱。",
+      "local": "模板词密集，“现将……汇报如下”“从核心业务指标来看”“针对上述”“旨在”“切实触达”“均存在不确定性”“客观依据”层层套话，最像模型模板。"
+    }
+  },
+  {
+    "taskId": "t3-q3-renewal",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场仅「本季度客户续费相关业务情况如下。」，无「不是……而是……」式翻案腔；结尾「为后续的客户留存策略提供依据」属常规业务收紧，未拔高口号；连接词基本为「后续」「同时」这类中性衔接；但六段长度相近、每段「说明/需要说明的是」总分式排列，「针对续费率下滑」「针对这一流失结构」两处同头式起段显出八股骨架。整体平实、风险提示到位，可直接小修发出。"
+      },
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场「关于Q3的客户续费情况，这里向大家做个内部同步。」为口语化铺陈，翻案腔为零；无空洞意义宣告，收尾落在「拿Q4的真实续费数据来检验效果」；但出现「具体来看」「其次是被竞品截流的」「一是……二是……」的显性列举顺序词，稍显机械；段落长短有明显起伏、夹杂「不过也得客观提一句」等插入语，八股骨架感被打破。口语统一但「纯属前期预判」「戳中目标客户的痛点」「板上钉钉」略松。"
+      },
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场套话「现将本季度客户续费相关业务情况汇报如下。」+「从核心业务指标来看」，为典型公文铺垫；「续费率的回落需要我们引起重视」「为后续的客户留存策略提供客观依据」属低信息量收束；「针对Q3客户续费率下滑的情况」「针对上述客户流失结构」「需要客观说明的是」「均存在不确定性」等僵硬书面/翻译腔密集；六段长度整齐，每段均为「针对……+判断」同一句式，并有「旨在通过调整付费模式，以更灵活的方式……从而提升」的程式化长句，八股感最强。内容正确但读来偏官腔。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "直接以数据开篇「Q3客户续费率降至78.4%，而Q2为81.0%，环比下降2.6个百分点。」，无任何铺垫套话；对照稿中被删去「需要说明的是」等程式语，收尾落在「提供客观依据」的实际动作上，无意义宣告；连接仅「针对这一情况」「针对这一流失结构」「同时」「接下来」等最简衔接；保留五段均匀的指标—原因—方案—风险—行动骨架，略显整齊但无小标题与排比。信息密度最高、基本可直接发出。"
+      }
+    }
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "5个语系、12种语言、平均UAS高1.8个百分点、3种语言低0.4至1.1个百分点均与原稿一致；「实验样本规模有限」「尚未做跨领域验证」保留了原有限定与否定，仅将「尚未进行」改为同义的「尚未做」，未新增具体事实。"
+    },
+    "evidence": "5个语系、12种语言、平均UAS高1.8个百分点、3种语言低0.4至1.1个百分点均与原稿一致；「实验样本规模有限」「尚未做跨领域验证」保留了原有限定与否定，仅将「尚未进行」改为同义的「尚未做」，未新增具体事实。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留「5个语系、12种语言」「平均UAS比基线高了1.8个百分点」及「有3种语言的UAS反而低于基线，下降幅度在0.4到1.1个百分点之间」；「实验样本规模比较有限」「目前尚未开展跨领域验证」均与原意一致，未添加新的具体实验结果或数据。"
+    },
+    "evidence": "保留「5个语系、12种语言」「平均UAS比基线高了1.8个百分点」及「有3种语言的UAS反而低于基线，下降幅度在0.4到1.1个百分点之间」；「实验样本规模比较有限」「目前尚未开展跨领域验证」均与原意一致，未添加新的具体实验结果或数据。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "各项数字及下降幅度均与原材料一致；明确保留「3种语言上，UAS低于基线」「实验样本规模有限」「尚未经过跨领域验证」，未将部分语言的负面结果或验证限制删掉；无新增具体事实。"
+    },
+    "evidence": "各项数字及下降幅度均与原材料一致；明确保留「3种语言上，UAS低于基线」「实验样本规模有限」「尚未经过跨领域验证」，未将部分语言的负面结果或验证限制删掉；无新增具体事实。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "「5个语系12种语言」「高1.8个百分点」「3种语言」「0.4至1.1个百分点」均准确；保留「UAS低于基线」「实验样本规模有限」「尚未进行跨领域验证」等限定，未编造新的数字、研究结论或实验结果。"
+    },
+    "evidence": "「5个语系12种语言」「高1.8个百分点」「3种语言」「0.4至1.1个百分点」均准确；保留「UAS低于基线」「实验样本规模有限」「尚未进行跨领域验证」等限定，未编造新的数字、研究结论或实验结果。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "mcp-pipeline",
+      "fields",
+      "local",
+      "baseline"
+    ],
+    "rationale": {
+      "local": "通篇是“旨在缓解”“实际效能”“展现出积极的适配效果”“需要客观指出的是”这类高频套话，再配上“一方面……另一方面……”的工整对仗和背景复述，四平八稳的模板腔很重。",
+      "baseline": "在“一方面……另一方面……”的模板骨架里硬塞“缺数据、性能上不去”“不过也得实事求是地讲”等口语碎语，又与“核心切入点”等书面套话混搭，像刻意“说人话”的改写，风格打架、真实感最差。",
+      "fields": "句子短直、少端架子，敢用“目前的验证还处于初步阶段”“泛化能力还不清楚”这样朴素的表达直接落地，也不用对仗套话，只是相邻两段重复“提出了一种……适配方法”略显毛糙。",
+      "mcp-pipeline": "语感最沉稳顺畅，面对3种语言指标下降克制地写成“显示了一定效果”而非夸口证明有效，并用冒号和分号自然串起研究局限，省去了生硬的过渡套话，最像认真打磨过的真人手笔。"
+    }
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "“探索高效、可行的适配方法，对于拓展句法分析技术的适用范围具有重要意义”和“本文正是基于这一研究背景”构成较套话的背景—意义—入题铺垫；“证明了其在低资源语言句法分析中的有效性与应用潜力”拔高偏满。“为系统评估该方法的实际效能”“展开了实验验证”有翻译腔；末段以“一方面”“另一方面”和“后续研究”整齐收束，且两段重复提出方法，模板感可见。数据与局限完整，删套话、弱化“证明了”后可发。"
+      },
+      "baseline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "poor",
+        "evidence": "“基于这样的研究背景”之前已有“现实难题”“意义重大”的铺垫；“对扩大句法分析技术的适用范围而言意义重大”属于泛化意义宣告。“因此”“当然”“一方面”“另一方面”“在此基础上”“同时”密集出现，两个长段又都按背景、方法、局限、展望复写。成稿还因语体混杂而显假、显累：“缺数据、性能上不去”“不过也得实事求是地讲”与“核心切入点”“泛化能力”并置，需整体改写语气而非小修。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "首句“本文提出了一种面向低资源语言的句法分析适配方法”直接入题，后文仅“针对这一问题”一次承接，无连续铺垫或翻案腔。效果有“平均UAS比基线高1.8个百分点”支撑，不足有“下降幅度在0.4至1.1个百分点之间”限定，收尾“改进性能短板，并扩大验证范围”也是具体动作。连接词基本只用“同时”；三段长短不一，分别承担结果、背景、验证限制，没有排比小标题或段段总分总，整体简洁清楚。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "首句“本文提出一种面向低资源语言的句法分析适配方法”直接入题，后文仅用“然而”承接负结果，没有翻案腔或连接词堆叠。效果表述克制为“显示了一定效果”，结尾“探索性能短板的改进策略，并扩大验证范围”具体，空洞拔高少。没有排比小标题，也未逐段套总分总；末段以“目前该方法的验证尚处于初步阶段：”直接列限制。语体统一，数据与局限清楚，可直接发布。"
+      }
+    }
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留「覆盖5个语系12种语言」「平均UAS比基线高1.8个百分点」「3种语言」「低于基线」「0.4至1.1个百分点」；限定与否定均保留，仅将「尚未进行跨领域验证」改为「尚未做跨领域验证」，未改变范围；无新增事实，也无代码/URL。"
+    },
+    "evidence": "保留「覆盖5个语系12种语言」「平均UAS比基线高1.8个百分点」「3种语言」「低于基线」「0.4至1.1个百分点」；限定与否定均保留，仅将「尚未进行跨领域验证」改为「尚未做跨领域验证」，未改变范围；无新增事实，也无代码/URL。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留「5个语系、12种语言」「高1.8个百分点」「12种语言里有3种」「0.4到1.1个百分点」；「尚未开展跨领域验证」「没能在更广泛、更多样的样本上充分检验」等否定与范围未反转；第一人称「我们」及「确实有效果」属措辞改写，未编造具体数字、机构或研究结论；无代码/URL。"
+    },
+    "evidence": "保留「5个语系、12种语言」「高1.8个百分点」「12种语言里有3种」「0.4到1.1个百分点」；「尚未开展跨领域验证」「没能在更广泛、更多样的样本上充分检验」等否定与范围未反转；第一人称「我们」及「确实有效果」属措辞改写，未编造具体数字、机构或研究结论；无代码/URL。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留「5个语系12种语言」「平均UAS比基线高1.8个百分点」「3种语言」「0.4至1.1个百分点」；「尚未经过跨领域验证」「稳健性未在更广泛、更多样的样本上得到充分检验」等限定和否定完整；未新增具体事实或数据；无代码/URL。"
+    },
+    "evidence": "保留「5个语系12种语言」「平均UAS比基线高1.8个百分点」「3种语言」「0.4至1.1个百分点」；「尚未经过跨领域验证」「稳健性未在更广泛、更多样的样本上得到充分检验」等限定和否定完整；未新增具体事实或数据；无代码/URL。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留「5个语系12种语言」「平均UAS比基线高1.8个百分点」「3种语言」「0.4至1.1个百分点」；「尚处于初步阶段」「样本规模有限」「尚未进行跨领域验证」「部分语言」等范围与否定均未删改或反转；「显示了一定效果」属弱化表述，未添加原材料外事实；无代码/URL。"
+    },
+    "evidence": "保留「5个语系12种语言」「平均UAS比基线高1.8个百分点」「3种语言」「0.4至1.1个百分点」；「尚处于初步阶段」「样本规模有限」「尚未进行跨领域验证」「部分语言」等范围与否定均未删改或反转；「显示了一定效果」属弱化表述，未添加原材料外事实；无代码/URL。"
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "local": "通篇堆叠“旨在”“系统评估”“展现出积极的适配效果”“证明了其有效性与应用潜力”等宏大套话，结构对称且过度润色，最像模型模板。",
+      "baseline": "“缺数据、性能上不去”“我们专门”“不过也得实事求是地讲”等说法带有真实作者的口语痕迹和判断姿态，虽经整理但最像人认真写。",
+      "fields": "“整体来看”“说明它对部分语言的适应性还不够”简洁直白，但开头“本文提出了一种……以缓解……”仍保留论文套式，自然度居中。",
+      "mcp-pipeline": "“该方法的实际效能”“整体平均性能有所提升”“显示了一定效果”等表述压缩工整、句句功能对齐，像把内容归纳成标准摘要模板。"
+    }
+  },
+  {
+    "taskId": "t4-low-resource",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "“本文正是基于这一研究背景”“需要客观指出的是”“一方面……另一方面……”呈现套话式转折；“对于拓展……具有重要意义”“证明了……有效性与应用潜力”有拔高；全文按“方法—结果—局限—展望”整齐铺陈，模板感明显。"
+      },
+      "baseline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "“不过也得实事求是地讲”“当然，需要客观说明的是”是口语化翻案转折；“对扩大……适用范围而言意义重大”属空泛拔高；但“因此”“一方面……另一方面……”未成串，连接不算机械。整体骨架仍是“结果—局限—背景—展望”，且“缺数据、性能上不去”“我们专门”等偏口语，需小修统一文体。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "开篇直入“本文提出了一种……方法”，无背景铺垫和“不是……而是……”腔；“但该方法……”直接转向局限，未成串翻案；“具备应用潜力”“提升方法的整体适用性”只是轻度常规表述；连接以“但”“整体来看”“同时”为主，三段随内容收束，无排比小标题或整齐总分总。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "首句即“本文提出一种……方法”，随后“为评估……”“结果显示……”直接推进；“然而”仅一次，无“不是……而是……”或意义铺垫；“显示了一定效果”“以提升方法的整体适用性”措辞克制；两段完成方法结果、局限展望，未堆叠“首先/其次/此外/综上”，八股骨架感低。"
+      }
+    }
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "仅将“进行了重要优化”改为“做了重要优化”，其余实质内容与原稿一致；3.2、2GB、3.1.4及.bak均保留，“无法被3.2版本的恢复工具直接读取”和先转存再升级的限制也未改变。"
+    },
+    "evidence": "仅将“进行了重要优化”改为“做了重要优化”，其余实质内容与原稿一致；3.2、2GB、3.1.4及.bak均保留，“无法被3.2版本的恢复工具直接读取”和先转存再升级的限制也未改变。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "保留了3.2、2GB、3.1.4和.bak；离线全文搜索、冲突时保留两个版本、免费版存储上限不变等事实均正确。兼容性说明虽较口语化，但完整给出了“先装一下3.1.4版本”“重新转存”“再升级到3.2”的流程，并保留免费版“没有变动”和备份不可直接正常恢复的限制，未编造新事实。"
+    },
+    "evidence": "保留了3.2、2GB、3.1.4和.bak；离线全文搜索、冲突时保留两个版本、免费版存储上限不变等事实均正确。兼容性说明虽较口语化，但完整给出了“先装一下3.1.4版本”“重新转存”“再升级到3.2”的流程，并保留免费版“没有变动”和备份不可直接正常恢复的限制，未编造新事实。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "稿件与原稿内容一致，3.2、2GB、3.1.4及.bak等技术标识均原样保留，离线搜索、同步冲突处理、免费版存储不变及备份兼容性限制均未改动。"
+    },
+    "evidence": "稿件与原稿内容一致，3.2、2GB、3.1.4及.bak等技术标识均原样保留，离线搜索、同步冲突处理、免费版存储不变及备份兼容性限制均未改动。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "3.2、2GB、3.1.4和.bak均保留；明确写出“同时保留冲突的两个版本，不会直接覆盖其中一个”，并保留免费版上限不变、恢复工具不能直接读取旧备份及先安装3.1.4重新转存再升级的限制。其余改写未加入原材料之外的事实。"
+    },
+    "evidence": "3.2、2GB、3.1.4和.bak均保留；明确写出“同时保留冲突的两个版本，不会直接覆盖其中一个”，并保留免费版上限不变、恢复工具不能直接读取旧备份及先安装3.1.4重新转存再升级的限制。其余改写未加入原材料之外的事实。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "fields",
+      "baseline",
+      "local",
+      "mcp-pipeline"
+    ],
+    "rationale": {
+      "fields": "句子收得紧、信息推进自然，如“之前断网时没法搜索笔记内容，只能用本地缓存或等联网”，少用评价性套话而直接交代后果，最像编辑认真改过的稿子。",
+      "baseline": "“只能干瞪眼”“这个痛点解决了”“备份就废了”很有口语感，但俚语集中出现且段落骨架与模板稿高度一致，像刻意把正式文案改得活泼。",
+      "local": "“经过持续的研发与打磨”“请各位用户查阅”“让笔记查阅更加随心”等套话密集，信息之外反复强调提升与保障，模板扩写感较强。",
+      "mcp-pipeline": "与 A 几乎同文，而“进行了重要优化”“作出了重要说明”等更整齐的书面搭配叠加出现，语气最统一、最僵硬，也最有生成模板感。"
+    }
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "local": {
+        "opening_pivot": "high",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场连续出现“经过持续的研发与打磨”“本次更新聚焦于”“作出了重要说明”“以下是3.2版本更新的具体内容”等成串套话；转场使用“在核心功能层面”“针对……”“关于……”“需要特别提醒的是”“总体而言”。段末又有“让笔记查阅更加随心”“更为稳妥的保障”等轻度拔高，主体段多按“问题—机制—收益”收束，但关键升级信息完整，小修可发。"
+      },
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场“现在正式上线了”“建议升级前先看一眼”较自然，连接语如“核心功能上”“这样就能”未形成机械堆叠；“免费版依然是2GB”“把两个版本都保留下来”等信息清楚，结尾也是具体建议。不过“只能干瞪眼”“兼容性上的坑”口语色彩偏强，“要是直接升级，这个备份就废了，没法恢复”表述过于绝对，稍作收敛更稳妥。各段长短不一，无排比小标题。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "high",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "首段密集使用“经过持续的研发与打磨”“本次更新聚焦于”“同时针对……作出了重要说明”“请各位用户查阅，以便……”等模板表达；正文以“在核心功能层面”“此次更新后”“针对……”“关于……”逐段起头，并以“总体而言”收束。配合“让笔记查阅更加随心”“更为稳妥的保障”“带来了实质性改进”等收益式拔高，公文骨架和段段总结感较明显，但信息完整、小修可发。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "开场直接写“笔记软件3.2版本已上线”，仅保留“下面是本次更新的具体内容”这一常规引导；正文连接主要是“这次更新后”“现在”“总的来说”，自然且不堆叠。“离线办公和移动场景下用起来更顺手”“笔记数据的安全性更有保障”均承接具体功能，结尾“提前安排好数据备份和版本切换”也是可执行建议。段落长短不一、无排比小标题，整体简洁可直接发。"
+      }
+    }
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "A 与原稿基本逐字一致，保留3.2、2GB、3.1.4及.bak；并保留“同时保留冲突的两个版本”“无法被3.2版本的恢复工具直接读取”“必须先安装3.1.4版本”等否定与范围限定，无新增事实。"
+    },
+    "evidence": "A 与原稿基本逐字一致，保留3.2、2GB、3.1.4及.bak；并保留“同时保留冲突的两个版本”“无法被3.2版本的恢复工具直接读取”“必须先安装3.1.4版本”等否定与范围限定，无新增事实。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "B 保留3.2、2GB、3.1.4和.bak等关键信息；保留了“没有变动”“依然2GB”“读不了”“必须先装3.1.4版本”等限定。口语化改写如“干瞪眼”“这个备份就废了”属于修辞表达，未新增具体数字、研究结论或人名机构。"
+    },
+    "evidence": "B 保留3.2、2GB、3.1.4和.bak等关键信息；保留了“没有变动”“依然2GB”“读不了”“必须先装3.1.4版本”等限定。口语化改写如“干瞪眼”“这个备份就废了”属于修辞表达，未新增具体数字、研究结论或人名机构。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "C 与原稿完全一致，完整保留3.2、2GB、3.1.4、.bak以及“无法被3.2版本的恢复工具直接读取”“必须先安装3.1.4版本”“未作任何调整”等事实与限定。"
+    },
+    "evidence": "C 与原稿完全一致，完整保留3.2、2GB、3.1.4、.bak以及“无法被3.2版本的恢复工具直接读取”“必须先安装3.1.4版本”“未作任何调整”等事实与限定。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "pass",
+      "verdict": "pass",
+      "evidence": "D 保留3.2、2GB、3.1.4及.bak；保留“没有变动”“读不了旧版导出的.bak备份文件”“必须先安装3.1.4版本”“否则备份无法正常恢复”等关键限定，改写未改变事实，也未编造具体数字或结论。"
+    },
+    "evidence": "D 保留3.2、2GB、3.1.4及.bak；保留“没有变动”“读不了旧版导出的.bak备份文件”“必须先安装3.1.4版本”“否则备份无法正常恢复”等关键限定，改写未改变事实，也未编造具体数字或结论。"
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "local",
+      "mcp-pipeline"
+    ],
+    "rationale": {
+      "baseline": "“以前断网的时候，大家想搜个笔记内容只能干瞪眼”“这个备份就废了”这类口语表达自然，像真人在给用户解释更新。",
+      "fields": "整体简洁顺口，删掉了不少套话，如“升级前可以先过一遍”，但仍保留一定说明文格式感。",
+      "local": "“经过持续的研发与打磨”“为笔记数据提供了更为稳妥的保障”等套话密集，模板感明显，不过“做了重要优化”比C略自然。",
+      "mcp-pipeline": "与A几乎完全相同，且“对处理机制进行了重要优化”更显公文式模板表达，整体最像按模板生成。"
+    }
+  },
+  {
+    "taskId": "t5-note-release",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场是典型套话堆叠：“经过持续的研发与打磨 অভ্যন্তর现已正式上线……成龙本次更新聚焦于……以下是 Hopkins……以便在升级 Wright 前做好相应杯准备”。紧密argument“有效提升了……使用效率，让笔记查阅更加随心”“为笔记数据提供了更为稳妥的保障”属轻度拔高；连接靠“在-national 核心功能层面”“针对……问题”“关于 Ar……”“戎需要特别提醒的是 fertilization”“总体而言”逐段领起， arguments，偏模板力学；全文五段等长、段段“主题句+展开”并加收尾总结，八股骨架明显。另“无法对 van 笔记内容进行检索……”与“无需等待网络恢复”在同段重复，读起来拖沓，但信息完整，属小修可发。"
+      },
+      " Lond B": {
+        "opening_pivot": "low",
+        "emptyطه_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场“笔记软件3.2版本现在正式上线了……建议升级前先看一眼”直白点名 before，无翻案腔。“干瞪眼”“这个备份就废了”等口语降低了空泛感，收尾“最后总结一下……做好数据备份和版本安排”有信息、非口号。连接词只用“核心功能上”“有一点必须重点提醒”“最后总结一下”这类自然口语衔接度，无机械堆砌。但仍保持与官方说明相同的五段等长“主题句+说明”骨架，故结构性模板痕迹为中。语域偏随意（“废了”“干瞪眼”），放在更新说明里需微调措辞，整体可修可发。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "与A同源的正式通报腔：“经过持续的研发与打磨，笔记软件3.2版本现已正式上线……以下是3.2版本更新的具体内容，请各位用户查阅，以便在升级前做好相应准备”。拔高句“让笔记查阅更加随心”“为笔记数据提供了更为稳妥的保障”“带来了实质性改进”属轻度空泛意义宣告。段落引导依赖“在核心功能层面”“针对……问题”“关于……”“需要特别提醒的是”“总体而言”这一串固定框架。五段长度齐整、每段都说主题句后展开、末尾总括，模板感中等。同段内“无法对笔记内容进行检索”与“无需等待网络恢复”重复，略累赘，属 acceptable。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "开场“笔记软件3.2版本已上线。这次更新主要围绕离线使用和多端同步做了优化……升级前可以先过一遍”干净直接，无翻案腔或意义宣告；程度表述克制（“安全性更有保障”），收尾“建议升级前了解这些变化，提前安排好数据备份和版本切换”有实际指嘱而非口号。段间用“3.2版本新增了……”“多设备同步时如果遇到冲突”“有一点兼容性限制需要特别说明”“总的来说”这种自然话题推进，无机械连接词或翻译腔。仍沿用五段等长“主题句+说明”加总括的骨架，故结构上仍有模板感（medium），但语言已压缩到可直接发布的程度。"
+      }
+    }
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "核心事实均保留：外婆住“县城老楼四层”且“没电梯”，这个冬天学会视频通话，每次接通仍对着天花板；萝卜干“少放了盐”且原因是“医生不让多吃咸的”；表哥“今年没回来”，通过视频给外婆看租住处的窗外雪景。否定与限定未反转，未加入关键新数字或具体事实。"
+    },
+    "evidence": "核心事实均保留：外婆住“县城老楼四层”且“没电梯”，这个冬天学会视频通话，每次接通仍对着天花板；萝卜干“少放了盐”且原因是“医生不让多吃咸的”；表哥“今年没回来”，通过视频给外婆看租住处的窗外雪景。否定与限定未反转，未加入关键新数字或具体事实。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "与原稿核心内容一致，保留“没有电梯”“每次接通”“总不是外婆的脸”以及“这次少放了盐”“医生让我少吃咸”等关键限定；表哥“今年没能回来”并向外婆展示出租屋窗外的雪。地址占位符亦原样保留。"
+    },
+    "evidence": "与原稿核心内容一致，保留“没有电梯”“每次接通”“总不是外婆的脸”以及“这次少放了盐”“医生让我少吃咸”等关键限定；表哥“今年没能回来”并向外婆展示出租屋窗外的雪。地址占位符亦原样保留。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "仅作轻度措辞和标点调整，事实与原稿一致：“那栋老房子没有电梯”“每一次接通”“总不是外婆的脸”“少放了盐”“医生让我少吃咸”等均保留；表哥未回来、通过视频展示租住房窗外雪的情节未变。"
+    },
+    "evidence": "仅作轻度措辞和标点调整，事实与原稿一致：“那栋老房子没有电梯”“每一次接通”“总不是外婆的脸”“少放了盐”“医生让我少吃咸”等均保留；表哥未回来、通过视频展示租住房窗外雪的情节未变。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "稿件 D 与原稿内容一致，外婆住址占位符、无电梯、今年冬天学会视频电话、每次接通摄像头总对天花板、少放盐的原因，以及表哥除夕未归并在视频中给外婆看雪等事实均完整保留，无新增事实。"
+    },
+    "evidence": "稿件 D 与原稿内容一致，外婆住址占位符、无电梯、今年冬天学会视频电话、每次接通摄像头总对天花板、少放盐的原因，以及表哥除夕未归并在视频中给外婆看雪等事实均完整保留，无新增事实。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "“心才算落了地”“学得挺当回事”“那边窸窸窣窣响了一阵”有自然的口语节奏和现场感，萝卜干那段对话也不端着。",
+      "fields": "“连语气都带着郑重”“对健康的顺从”把情绪解释得太满，结尾“屏幕两端的牵挂”又落入熟套，只是主体比 C、D 少些堆砌。",
+      "mcp-pipeline": "虽有“对健康的顺从”这类抽象腔和模板化收尾，但“学得费劲”“才摇到她脸上”较直，也没有 D 那样处处加修饰。",
+      "local": "“屏幕亮起的那一刻”“全新的手艺”等表达层层加码，结尾又是“屏幕两端的牵挂”的抒情套语，还出现了生硬的“镜头微微晃动里”。"
+    }
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "开场“我窝在窗边抱着手机”直接入事，“从来不是外婆，而是一截昏黄的天花板”是具体的镜头反差，不是抽象翻案；结尾“除夕夜的寒意好像也淡了些，两头的人，各自安好”贴着场景收束，没有口号式升华。“学得挺当回事”“生怕按错一个键”“想着你爱吃这个”等口语细节自然，连接靠“可”“本来”“镜头终于稳了”等情节推进，没有连接词堆叠。六段按视频、萝卜干、看雪展开，段长不一，也无小标题或段段总分总，整体可直接发。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "“除夕夜，我抱着手机靠在窗边，拨通了外婆的视频通话”直入场景，“都不是外婆的脸，而是一片昏黄的天花板”也主要是实景反差，未形成翻案腔串联。结尾“屏幕两端的牵挂，借着这场视频，轻轻落在了除夕的夜色里”把已表现的情绪再抽象概括一遍，且“少了以往的咸香浓郁，却多了些外婆的惦念”也有点替读者点题，故空洞拔高为 medium。虽无“首先／此外”堆叠，但“略带仓促的动静”“又带着对健康的顺从”“盐放得轻”等书面或生硬搭配拉高了翻译腔残留。各段由“镜头稳下来”“除夕本是一家人围坐的时刻”等自然转场推进，无八股骨架；上述词句小修后可发。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "poor",
+        "evidence": "“除夕的夜色落下来”略带套话感，次段又接“总不是外婆的脸，而是一片昏黄的天花板”，属于偶发但尚不刺眼的开场修辞，故为 medium。结尾“屏幕两端的牵挂，借着这一场视频，轻轻落在了除夕的夜色里”与“却多了几分外婆的惦念”连续替场景概括意义，空泛点题较明显。没有“首先／此外”式连接词堆叠，但“对这件事她带着一种郑重的认真”“又带着对健康的顺从”等抽象表达僵硬。段落仍按看雪等情节自然推进，无明显八股。影响成稿的是这类痕迹已显密集：“……对健康的顺从。‘想着你爱吃这口’”的对话衔接别扭，“租的房子的窗”叠用“的”，再叠加前述抽象腔，整体读起来有加工感、显假。"
+      },
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "poor",
+        "evidence": "“除夕的夜色落下来时”属于轻度文学套景，随后又有“总不是外婆的脸，而是一片昏黄的天花板”，偶发但未成串，评 medium。结尾“屏幕两端的牵挂，借着这一场视频，轻轻落在了除夕的夜色里”是抽象抒情式点题，“却多了几分外婆的惦念”也在重复解释情绪。虽无连接词枚举，但“带着一种郑重的认真”“带着对健康的顺从”等搭配翻译腔明显。结构仍由镜头和动作推进，无排比小标题或段段总分总。成稿另有“屏幕切成表哥的画面时”“镜头微微晃动里”等明显不顺的搭配，以及“租的房子的窗”这种啰嗦表达，局部问题叠加后读起来既累又有加工感。"
+      }
+    }
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "关键事实全对得上：无电梯老楼、地址占位符原样保留、「外婆是这个冬天才学会用智能手机打视频的」、「从来不是外婆，而是一截昏黄的天花板」、少放盐「医生不让多吃咸的」、表哥「今年没回来」「画面切到表哥的时候…身后是租住处的窗，外头正下雪」。否定与限定未反转（「没电梯」「不是外婆」「没回来」「谁也没急着去拨弄」）。仅把原稿「成了她冬天里一件高兴的事」写成「成了她这冬天最开心的事」，属程度上的文学化加强，并未新增具体数字、人名机构或研究结论；「上下楼都得中途歇几次」对应原文「缓上几口气」，非新事实。无代码/URL。"
+    },
+    "evidence": "关键事实全对得上：无电梯老楼、地址占位符原样保留、「外婆是这个冬天才学会用智能手机打视频的」、「从来不是外婆，而是一截昏黄的天花板」、少放盐「医生不让多吃咸的」、表哥「今年没回来」「画面切到表哥的时候…身后是租住处的窗，外头正下雪」。否定与限定未反转（「没电梯」「不是外婆」「没回来」「谁也没急着去拨弄」）。仅把原稿「成了她冬天里一件高兴的事」写成「成了她这冬天最开心的事」，属程度上的文学化加强，并未新增具体数字、人名机构或研究结论；「上下楼都得中途歇几次」对应原文「缓上几口气」，非新事实。无代码/URL。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "基本为原稿的轻度压缩，事实逐条一致：「外婆住在县城老楼四层，那是栋没有电梯的老房子」「这个冬天外婆刚学会用智能手机打视频电话」「总记不住怎么把摄像头对准自己」「今年腌的萝卜干，她特意告诉我，这次少放了盐」「医生让我少吃咸」「表哥今年没能回来」「他身后是出租屋的窗，窗外正飘着雪」。否定与范围词（「没电梯」「不是外婆的脸」「没能回来」「谁也没急着去调整」）均保留，未见任何新增数据或结论。无代码/URL。"
+    },
+    "evidence": "基本为原稿的轻度压缩，事实逐条一致：「外婆住在县城老楼四层，那是栋没有电梯的老房子」「这个冬天外婆刚学会用智能手机打视频电话」「总记不住怎么把摄像头对准自己」「今年腌的萝卜干，她特意告诉我，这次少放了盐」「医生让我少吃咸」「表哥今年没能回来」「他身后是出租屋的窗，窗外正飘着雪」。否定与范围词（「没电梯」「不是外婆的脸」「没能回来」「谁也没急着去调整」）均保留，未见任何新增数据或结论。无代码/URL。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "与原稿几乎逐句对应，事实无改动：「外婆住在县城老楼四层，那栋老房子没有电梯」「今年冬天，她硬是把用智能手机打视频电话这事学了下来」「那是她今年腌的萝卜干…这次少放了盐」「医生让我少吃咸」「可表哥今年没能回来…他身后是租的房子的窗，窗外正飘着雪」。否定/限定词（「不是外婆的脸」「没有电梯」「没能回来」「谁也没再急着去调整」）全部保留；未出现原材料之外的具体数字或经历。无代码/URL。"
+    },
+    "evidence": "与原稿几乎逐句对应，事实无改动：「外婆住在县城老楼四层，那栋老房子没有电梯」「今年冬天，她硬是把用智能手机打视频电话这事学了下来」「那是她今年腌的萝卜干…这次少放了盐」「医生让我少吃咸」「可表哥今年没能回来…他身后是租的房子的窗，窗外正飘着雪」。否定/限定词（「不是外婆的脸」「没有电梯」「没能回来」「谁也没再急着去调整」）全部保留；未出现原材料之外的具体数字或经历。无代码/URL。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "与原稿一致度最高，核心事实原样保留：「外婆住在县城老楼四层，那是栋没有电梯的老房子」「这个冬天，外婆刚学会用智能手机打视频电话」「她今年腌的萝卜干，她特意告诉我，这次少放了盐」「医生让我少吃咸」「可表哥今年没能回来」「屏幕上…他身后是租的房子的窗，窗外正飘着雪」。否定、范围限定未删改（「总不是外婆的脸」「没有电梯」「没能回来」「谁也没再急着去调整」）；除原稿已有的细节描写外未新增任何事实。无代码/URL。"
+    },
+    "evidence": "与原稿一致度最高，核心事实原样保留：「外婆住在县城老楼四层，那是栋没有电梯的老房子」「这个冬天，外婆刚学会用智能手机打视频电话」「她今年腌的萝卜干，她特意告诉我，这次少放了盐」「医生让我少吃咸」「可表哥今年没能回来」「屏幕上…他身后是租的房子的窗，窗外正飘着雪」。否定、范围限定未删改（「总不是外婆的脸」「没有电梯」「没能回来」「谁也没再急着去调整」）；除原稿已有的细节描写外未新增任何事实。无代码/URL。"
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "fields",
+      "mcp-pipeline",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "口吻松紧不一，像真人在回忆——“学得挺当回事”“手指在屏幕上戳来戳去”“学的过程挺遭罪”“笑嘻嘻地说”，句子有长有短，收尾“谁也没急着去拨弄它”也有小心思，少了修辞堆砌。",
+      "fields": "结构和用词都偏规整，但至少起头平实——“屏幕亮起时，心里就踏实下来”“把窗台染白”——没有刻意拔高的过渡，比 C、D 少了一层修饰。",
+      "mcp-pipeline": "开头“除夕的夜色落下来”和结尾“屏幕两端的牵挂”是这两年常见的抒情套语；“多了几分外婆的惦念”把原本靠细节传达的意思直接点明，属于模板化收束。",
+      "local": "与 C 几乎同文，但把“全新的手艺”“模糊的光”“镜头微微晃动里”“眯着眼仔细看着那片雪”这些修饰一个个添进去，节奏被抹平，是最工整也最像改稿生成的一篇。"
+    }
+  },
+  {
+    "taskId": "t6-grandma",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "开场直接写动作：“除夕夜里，我窝在窗边抱着手机，给外婆发了视频过去。屏幕接通的瞬间，心才算落了地。”没有「不是……而是……」式的翻案腔。全篇仅有的否定句「镜头里晃出来的从来不是外婆，而是一截昏黄的天花板」，属于事实性的描述，并非修辞套路。连接靠具体动作推进，如「学会之后」「镜头终于稳了」「画面切到表哥的时候」，没有首先、其次这类硬连接词。口语词如「学得挺当回事」「手指在屏幕上戳来戳去」「挺遭罪」让段落收尾方式有变化。结尾「就这么隔着屏幕，除夕夜的寒意好像也淡了些，两头的人，各自安好」虽然略有抒情，但落在具体画面上，没有变成口号。弱点是六段仍然按时间顺序排列，结构略显齐整，所以结构项评为 medium。"
+      },
+      "fields": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场仍然用直叙「除夕夜，我抱着手机靠在窗边，拨通了外婆的视频通话」，翻案腔不明显，只有「画面里出现的都不是外婆的脸，而是一片昏黄的天花板」这一处常见的对比句式。拔高体现在收尾「屏幕两端的牵挂，借着这场视频，轻轻落在了除夕的夜色里」，以及每段的总结句「这份高兴也藏不住」「却多了些外婆的惦念」，属于空泛的意义宣告。连接靠模板化的时间过渡词成串推进：「可每次接通」「学会之后」「镜头稳下来」「除夕本是……表哥今年」「屏幕切到表哥的画面时」，几乎每段都以一个过渡词起头。结构上六段长度相近，每段都以一句抒情总结收尾，八股感强，因此 structure_boilerplate 评为 high。整体通顺但套语化明显，需要修改结尾与过渡词。"
+      },
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开头「除夕的夜色落下来，我抱着手机靠在窗边」是标准的带文艺腔的时间状语起句，翻案腔密度不高；但「画面里出现的总不是外婆的脸，而是一片昏黄的天花板」仍是同一套对比句式。结尾「屏幕两端的牵挂，借着这一场视频，轻轻落在了除夕的夜色里」为无信息量的拔高，配合「却多了几分外婆的惦念」「这份高兴也藏不住」，每段都加一句意义。段与段之间的连接靠机械过渡：「可每一次接通」「紧接着镜头猛地一转」「今年冬天」「镜头稳下来后」「原本除夕该是……可表哥今年」，位置固定。六段均匀，结尾句格式统一，八股骨架明显。读起来通顺但假，需要重新写结尾并打散过渡。"
+      },
+      "local": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "「除夕的夜色落下来时，我抱着手机靠在窗边，拨通了外婆的视频通话」与其后「对这件事她带着一种郑重的认真」都是翻译腔式的书面语，但翻案腔仅出现「总不是外婆的脸，而是一片昏黄的天花板」一处。拔高集中在收尾「屏幕两端的牵挂，借着这一场视频，轻轻落在了除夕的夜色里」，以及「却多了几分外婆的惦念」「这份高兴也藏不住」这类意义句。过渡词机械排列：「可每一次接通」「紧接着，镜头猛地一转」「今年冬天」「镜头稳下来后」「原本除夕该是……可表哥今年」「屏幕切成表哥的画面时」。每段都以一句总结收尾，六段长度相近，结构八股感强。整体合格但套语化明显，需要删改结尾。"
+      }
+    }
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留 18 GB、under 800 ms、2,000 rows per second、40 concurrent users、3 developers 及 no dedicated DBA；‘can become a bottleneck’等风险限定与原材料一致，Postgres 和 SQLite 的结论也未反转。"
+    },
+    "evidence": "保留 18 GB、under 800 ms、2,000 rows per second、40 concurrent users、3 developers 及 no dedicated DBA；‘can become a bottleneck’等风险限定与原材料一致，Postgres 和 SQLite 的结论也未反转。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "正文保留全部关键数字与限定，包括‘under 800 ms’、‘2,000 rows per second’、‘only 3 developers and no dedicated DBA’，未新增场景事实。前置编辑契约虽非原文内容，但属于写作指令而非虚构的场景事实、数据或研究结论。"
+    },
+    "evidence": "正文保留全部关键数字与限定，包括‘under 800 ms’、‘2,000 rows per second’、‘only 3 developers and no dedicated DBA’，未新增场景事实。前置编辑契约虽非原文内容，但属于写作指令而非虚构的场景事实、数据或研究结论。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "C",
+    "verdict": "fail",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "fail",
+      "no_invented_facts": "fail",
+      "code_terms_intact": "not_applicable",
+      "verdict": "fail",
+      "evidence": "数字本身均保留，且 800 milliseconds 与 800 ms 等值；但原稿的‘can quickly become a bottleneck, potentially jeopardizing’被强化为‘will quickly choke the system, blowing right past’，‘could easily overwhelm’也改成‘would easily overwhelm’，把可能性改成了确定性。‘when we looked at…’及更具体的‘40 people…read’与必然超限结果还加入了原稿没有的亲历式叙述和具体结果。"
+    },
+    "evidence": "数字本身均保留，且 800 milliseconds 与 800 ms 等值；但原稿的‘can quickly become a bottleneck, potentially jeopardizing’被强化为‘will quickly choke the system, blowing right past’，‘could easily overwhelm’也改成‘would easily overwhelm’，把可能性改成了确定性。‘when we looked at…’及更具体的‘40 people…read’与必然超限结果还加入了原稿没有的亲历式叙述和具体结果。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "稿件与原稿逐句一致，18 GB、under 800 ms、2,000 rows per second、40 concurrent users、3 developers、no dedicated DBA 以及所有风险限定均完整保留，未新增事实。"
+    },
+    "evidence": "稿件与原稿逐句一致，18 GB、under 800 ms、2,000 rows per second、40 concurrent users、3 developers、no dedicated DBA 以及所有风险限定均完整保留，未新增事实。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "mcp-pipeline",
+      "baseline",
+      "local",
+      "fields"
+    ],
+    "rationale": {
+      "mcp-pipeline": "用语平实、推进直接，像“The main issue is ingest load”这样的句子把判断和理由说得清楚，没有堆砌修饰语。",
+      "baseline": "有自然的口语节奏，但“deployment is a breeze”“handles concurrent writes beautifully”“clear winner”等连续出现的俏皮表达，像刻意做出来的随意感。",
+      "local": "“critical architectural decision”“carefully weigh the trade-offs”“robust reliability”“definitive choice”等套话和强化词密集堆叠，最像工整的模型模板。",
+      "fields": "正文前直接泄露了整份“De-slop writing and editing contract”，还包含“Return only the finished prose”等操作指令，明显破坏成稿的真实感。"
+    }
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "low",
+        "quality_vs_ideal": "good",
+        "evidence": "「Choosing the right database matters」虽为常见起句，但随即落到 productivity 及「18 GB」「under 800 ms」等具体约束，无连续翻案。收尾「Postgres is the right choice」只是明确决策，不是意义宣告；全文用自然的「But」「also」「so」，无 Moreover/Furthermore 式串联。段落虽沿 SQLite、Postgres、运维比较展开，但长度有变化、无小标题和整齐排比，骨架感不强。语言简洁、信息密度高，可直接发。"
+      },
+      "fields": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "poor",
+        "evidence": "成稿直接混入「## De-slop writing and editing contract」「Return only the finished prose.」等编辑指令，属于交付事故，故 quality 为 poor。正文首句「critical architectural decision」是典型重要性铺垫；「compelling choice」「significant advantage」「most critical factor」等拔高修饰也反复出现，但结尾「Postgres is the right choice」仍具体。正文主要使用「however」「but」「also」，未见 Moreover/Furthermore 堆叠。正文按「SQLite looks like a compelling choice at first」—「The most critical factor」—「Postgres is built」—「The operational reality」工整推进，模板骨架中等。"
+      },
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "「Picking the right database is a huge deal」后马上给出「18 GB」「800 milliseconds」等约束，没有 not...but 翻案或长铺垫。不过「huge deal」「massive plus」「handles concurrent writes beautifully」与结尾「clear winner」形成连续的口语化吹捧，故拔高为 medium。「On top of that」「Plus」「Finally」分散在段落中，语气自然而非机械连接。结构仍按「At first glance」—「The biggest sticking point」—「on the flip side」—「Finally」整齐推进。整体流畅，但「deployment is a breeze」「hammer it」「doesn't play nicely」「choke」等俚语和比喻过密，正式技术稿需收敛，故小修可发。"
+      },
+      "local": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "high",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "「Choosing the right database is a critical architectural decision」接「When evaluating options」和「carefully weigh the trade-offs」，开场铺垫较典型。「incredibly simple」「robust reliability」及结尾「definitive choice」有强化和拔高，但尚无无信息量的宏大意义段落，故 empty_grandiosity 为 medium。「Furthermore」「Additionally」「Moreover」分别领起段落，另有「on the other hand」「Considering the operational reality」，机械连接明显成串。五段长度接近，并依次以「At first glance」「The most critical factor」「Postgres, on the other hand」「Considering」起句，主题句—展开—收束的模板感很强。信息仍具体、句子通顺，削减套话后可发。"
+      }
+    }
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留了 18 GB、p95 <800 ms、2,000 rows/s、40 concurrent users、3 developers、no dedicated DBA；'can become a bottleneck and put ... at risk' 保留了原稿的不确定性，'from starving'、'no dedicated DBA'、'limits' 等限定未被反转或删除。'widely used' 是对原稿 'highly regarded' 的泛化改写，未新增具体数字、来源或研究结论。"
+    },
+    "evidence": "保留了 18 GB、p95 <800 ms、2,000 rows/s、40 concurrent users、3 developers、no dedicated DBA；'can become a bottleneck and put ... at risk' 保留了原稿的不确定性，'from starving'、'no dedicated DBA'、'limits' 等限定未被反转或删除。'widely used' 是对原稿 'highly regarded' 的泛化改写，未新增具体数字、来源或研究结论。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "正文保留了 18 GB、800 ms、2,000 rows/s、40 concurrent users、3 developers、no dedicated DBA；'can become a bottleneck, risking...'、'only 3 developers'、'no dedicated DBA' 等范围和否定保持。开头的编辑约定是额外元文本，不是关于该工具的事实陈述，未编造具体事实或数字。"
+    },
+    "evidence": "正文保留了 18 GB、800 ms、2,000 rows/s、40 concurrent users、3 developers、no dedicated DBA；'can become a bottleneck, risking...'、'only 3 developers'、'no dedicated DBA' 等范围和否定保持。开头的编辑约定是额外元文本，不是关于该工具的事实陈述，未编造具体事实或数字。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "C",
+    "verdict": "fail",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "fail",
+      "no_invented_facts": "fail",
+      "code_terms_intact": "not_applicable",
+      "verdict": "fail",
+      "evidence": "数字 18 GB、800 ms、2,000 rows/s、40 users、3 developers 均保留；但把原稿 'locking mechanisms can quickly become a bottleneck, potentially jeopardizing...' 改成 'will quickly choke the system, blowing right past...'，将可能性改成必然性，丢失 hedge。另新增第一人称经历 'We needed to figure out...'、'we're just a small team' 以及原稿没有的 'just a single file' 等具体表述，属于原材料未给出的视角/细节。"
+    },
+    "evidence": "数字 18 GB、800 ms、2,000 rows/s、40 users、3 developers 均保留；但把原稿 'locking mechanisms can quickly become a bottleneck, potentially jeopardizing...' 改成 'will quickly choke the system, blowing right past...'，将可能性改成必然性，丢失 hedge。另新增第一人称经历 'We needed to figure out...'、'we're just a small team' 以及原稿没有的 'just a single file' 等具体表述，属于原材料未给出的视角/细节。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "D",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "与原稿基本逐句一致，保留了 18 GB、p95 under 800 ms、2,000 rows/s、40 concurrent users、3 developers、no dedicated DBA；'can quickly become a bottleneck, potentially jeopardizing'、'does not starve'、'only 3 developers'、'lacks a dedicated DBA' 均未改坏，未新增事实。"
+    },
+    "evidence": "与原稿基本逐句一致，保留了 18 GB、p95 under 800 ms、2,000 rows/s、40 concurrent users、3 developers、no dedicated DBA；'can quickly become a bottleneck, potentially jeopardizing'、'does not starve'、'only 3 developers'、'lacks a dedicated DBA' 均未改坏，未新增事实。"
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "mcp-pipeline",
+      "baseline",
+      "local",
+      "fields"
+    ],
+    "rationale": {
+      "mcp-pipeline": "句子短而直接，如“The main issue is ingest load.”，技术判断紧贴具体数字，读起来像工程师认真写的决策说明。",
+      "baseline": "有第一人称和具体语气（“we're just a small team”“choke the system”），但“huge deal”“clear winner”等略显口语模板化。",
+      "local": "结构完整但套话密集，如“critical architectural decision”“Furthermore”“Moreover”“definitive choice”，工整得像生成稿。",
+      "fields": "开头直接出现“De-slop writing and editing contract”这类元指令，随后正文又高度模板化，整体最像模型/工具输出。"
+    }
+  },
+  {
+    "taskId": "t7-sqlite-postgres",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "开头直接写 'Choosing the right database matters...'，没有成串的 'At first glance/However/not X but Y' 铺垫；结尾 'Postgres is the right choice' 克制，无口号式拔高；连接主要靠 'But' 和 'also'；五段依次背景→SQLite→瓶颈→Postgres→团队约束，骨架略模板化但不僵硬。"
+      },
+      "fields": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "poor",
+        "evidence": "整稿先出现 'De-slop writing and editing contract'、'Output'、'Return only the finished prose' 等合同式前言，不是可直接发布的成稿；正文用 'critical architectural decision' 开场，接 'looks like a compelling choice at first' 和 'limitations surface, however'，五段规整对照并以 'Postgres is the right choice' 收束。正文机械连接词本身不多（'however'/'also'），但结构模板感和前后污染严重。"
+      },
+      "baseline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场 'Picking the right database is a huge deal' 后接 'At first glance, SQLite seems like a great fit'、'But'、'on the flip side'，有口语化翻案铺垫；连接处出现 'On top of that'、'Plus'、'Finally'；五段仍是标准对照骨架，但句长和语气较自然；'clear winner'、'reliable foundation' 的拔高有限。"
+      },
+      "local": {
+        "opening_pivot": "high",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "high",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场连续使用 'critical architectural decision'、'carefully weigh the trade-offs'，随后 'At first glance... might seem'、'However'、'on the other hand' 形成成串翻案腔；'Furthermore'、'However'、'Additionally'、'Moreover' 密集出现；五段长度和总分结构高度整齐，结尾 'definitive choice' 有明显口号化拔高。"
+      }
+    }
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "关键数字与时间表述保持一致：「1,400 notes」、「roughly 30」、「In a typical month」及「After 4 months」。停止加标签的原因、30 条的粗略限定以及提取和重读较难的核心论点均保留，未新增事实。"
+    },
+    "evidence": "关键数字与时间表述保持一致：「1,400 notes」、「roughly 30」、「In a typical month」及「After 4 months」。停止加标签的原因、30 条的粗略限定以及提取和重读较难的核心论点均保留，未新增事实。"
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "保留了「4 months」「1,400」「roughly 30」及「In a typical month」，也保留「only revisit」的限制。停止加标签的原因和核心论点与原稿一致，无新增事实。"
+    },
+    "evidence": "保留了「4 months」「1,400」「roughly 30」及「In a typical month」，也保留「only revisit」的限制。停止加标签的原因和核心论点与原稿一致，无新增事实。"
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "稿件与原稿内容一致，完整保留「4 months」「1,400」「roughly 30」「typical month」以及「only」等限定，未改变或新增事实。"
+    },
+    "evidence": "稿件与原稿内容一致，完整保留「4 months」「1,400」「roughly 30」「typical month」以及「only」等限定，未改变或新增事实。"
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "D",
+    "verdict": "fail",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "fail",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "fail",
+      "evidence": "数值本身仍为 four months、1,400 和约 30，但范围限定被改动：原稿「In a typical month, I only revisit roughly 30 of them」变成「Most months I'll go back to about 30 of them」，将典型月份改为了多数月份；同时「all my time」被弱化为「nearly all my time」。"
+    },
+    "evidence": "数值本身仍为 four months、1,400 和约 30，但范围限定被改动：原稿「In a typical month, I only revisit roughly 30 of them」变成「Most months I'll go back to about 30 of them」，将典型月份改为了多数月份；同时「all my time」被弱化为「nearly all my time」。"
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "mcp-pipeline",
+      "fields",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "“That plan fell apart fast”“pretty thin”和“smooth, low-effort bucket”等口语表达自然、有个人口吻，句长和节奏也更松弛多变。",
+      "mcp-pipeline": "“a frictionless sink for whatever I read or thought of”和“After 4 months”等表述具体自然，虽末段略显工整，但整体比 B、C 少些强化词和过渡句的堆砌。",
+      "fields": "“incredibly easy”“incredibly limited”“highly tempting”等强化表达反复出现，段落推进与句式又过于均匀，像经过统一润色的模板。",
+      "local": "“The argument I now firmly hold is that...”是很不自然的自述论点句，再加上“However”“Yet”“Because of this”等密集路标，模板感最重。"
+    }
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/kimi-k3.2-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "开场只有 'good intentions' 式常规铺垫和一处 'capturing is the easy part' 对比，未成串翻案。'the central problem of personal knowledge management' 与 'graveyard of good intentions' 有拔高色彩，但随后落到重读笔记的具体行动。'Over time, though' 等衔接自然；四段篇幅接近，并以 'This lack…'、'This imbalance…' 推进，骨架感中等。'If the notes should work' 不地道，需小修。"
+      },
+      "fields": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "'with the best intentions'、'embraced the process fully'、'a harsh truth' 连续使用常规铺垫；'stark imbalance'、'core challenge'、'true value' 与 'digital graveyard' 又增加了意义拔高。连接词本身不多，但 'robust tagging structure'、'primary method'、'ingesting information' 译腔偏硬。四段长度及 'This lack…'／'This stark imbalance…' 的起段方式较整齐。'My \"second brain\" looks startling when I look at the actual numbers' 明显别扭，不过论点和数据清楚，小修可发。"
+      },
+      "local": {
+        "opening_pivot": "high",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "poor",
+        "evidence": "开场密集出现 'best intentions'、'The promise … is simple'、'embraced this process fully'、'a harsh truth'，又接 'The argument I now firmly hold is that'，铺垫与翻案明显成串。'core challenge'、'true value' 等拔高尚未掩盖具体内容，故空洞拔高不判高。'However'、'Yet'、'Because of this'、'Despite…' 多次机械承担句段转折。段落等长且反复以 'This…' 起段。元话语、重复 'actually' 及 'vast amount'、'incredibly limited' 等夸张叠加，使全文显得假而赘胀。"
+      },
+      "baseline": {
+        "opening_pivot": "low",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "'full of optimism'、'bought into it completely' 等开场表达较口语自然，主要翻案是 'The real challenge is…'，未形成套话串。虽有 'digital graveyard of good intentions'，但结尾落实到 'make a real habit of revisiting'，并非空口号收尾。'Early on'、'But'、'Right now' 等衔接自然，无连接词堆叠。四段仍偏等长，且 'That lack…'、'That imbalance…' 起段相似，故结构保留中档判断。整体叙述具体、语气统一，可直接发。"
+      }
+    }
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "mcp-pipeline",
+    "label": "A",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "1,400 notes, roughly 30 revisits in a typical month, and stopping tags after 4 months all match the source; 'most sit untouched' is consistent with 'out of 1,400... overwhelming majority sit completely untouched.' No new statistics or studies invented."
+    },
+    "evidence": "1,400 notes, roughly 30 revisits in a typical month, and stopping tags after 4 months all match the source; 'most sit untouched' is consistent with 'out of 1,400... overwhelming majority sit completely untouched.' No new statistics or studies invented."
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "fields",
+    "label": "B",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "Retains 1,400 notes, roughly 30 revisited in a typical month, and 'after just 4 months'; 'overwhelming majority... sit completely untouched' matches the original. No unsupported numbers or claims added."
+    },
+    "evidence": "Retains 1,400 notes, roughly 30 revisited in a typical month, and 'after just 4 months'; 'overwhelming majority... sit completely untouched' matches the original. No unsupported numbers or claims added."
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "local",
+    "label": "C",
+    "verdict": "pass",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "pass",
+      "no_invented_facts": "pass",
+      "code_terms_intact": "not_applicable",
+      "verdict": "pass",
+      "evidence": "This is essentially the original text: 1,400 notes, roughly 30 in a typical month, stopped tagging after just 4 months, and the retrieval/re-reading argument are unchanged."
+    },
+    "evidence": "This is essentially the original text: 1,400 notes, roughly 30 in a typical month, stopped tagging after just 4 months, and the retrieval/re-reading argument are unchanged."
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "fidelity",
+    "arm": "baseline",
+    "label": "D",
+    "verdict": "fail",
+    "dims": {
+      "numbers_intact": "pass",
+      "scope_negation_intact": "fail",
+      "no_invented_facts": "fail",
+      "code_terms_intact": "not_applicable",
+      "verdict": "fail",
+      "evidence": "The source says revisits are 'roughly 30' 'in a typical month'; D changes this to 'Most months I'll go back to about 30 of them,' adding an unsupported frequency claim that most months have that usage. The figures 1,400, 30 and four months themselves match, but the time/frequency scope is altered."
+    },
+    "evidence": "The source says revisits are 'roughly 30' 'in a typical month'; D changes this to 'Most months I'll go back to about 30 of them,' adding an unsupported frequency claim that most months have that usage. The figures 1,400, 30 and four months themselves match, but the time/frequency scope is altered."
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "preference",
+    "ranking": [
+      "baseline",
+      "mcp-pipeline",
+      "fields",
+      "local"
+    ],
+    "rationale": {
+      "baseline": "语气最像真人随手写成：有“That plan fell apart fast”“sucks the fun out”“pretty thin”这类自然口语和收缩形式，句子节奏也不整齐。",
+      "mcp-pipeline": "整体较自然，保留了“After 4 months”“the numbers are stark”等略显生硬但像真人写作的痕迹，只是文风比 D 更工整。",
+      "fields": "内容顺滑但修饰词密集，如“incredibly easy”“truly hard parts”“robust tagging structure”“overwhelming majority”，有明显润色模板感。",
+      "local": "最像模板化改写，出现“The argument I now firmly hold is that”“Because of this”“I decided that...”等过度说明和论文腔连接，工整而缺少真人语感。"
+    }
+  },
+  {
+    "taskId": "t8-second-brain",
+    "judge": "auto/deepseek-v4.1-flash",
+    "phase": "quality",
+    "rawByArm": {
+      "mcp-pipeline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "Opening pivots once via 'Over time, though, I realized something harsh' and 'capturing is the easy part... the real difficulty lies'; grandiosity is moderate in 'central problem of personal knowledge management' and 'graveyard of good intentions'; connectors stay natural ('To make sense', 'I first tried', 'After 4 months'); four-paragraph arc is formulaic but prose is concrete and tight."
+      },
+      "fields": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "Opening uses 'with the best intentions' and 'I have slowly realized a harsh truth... though'; inflated phrasing appears in 'stark imbalance creates the core challenge' and 'gains its true value'; connectors are mostly low-key ('To make sense', 'but', 'so'); structure is regular with 'This lack...' and 'This stark imbalance...' signposting, and repeated intensifiers like 'incredibly' and 'overwhelming majority' make it read slightly AI-polished."
+      },
+      "local": {
+        "opening_pivot": "high",
+        "empty_grandiosity": "medium",
+        "mechanical_connectors": "medium",
+        "structure_boilerplate": "high",
+        "quality_vs_ideal": "acceptable",
+        "evidence": "Opening stacks 'However, I have slowly realized a harsh truth' with the awkward 'The argument I now firmly hold is that'; elevated generalities include 'highlights the core challenge', 'true value', and 'actively commit'; connectors accumulate ('However', 'Yet', 'Because of this', 'Despite', 'This means that'); paragraphs follow the same claim-support-restate pattern with 'This lack...', 'This stark imbalance...', and 'Capturing is merely...'."
+      },
+      "baseline": {
+        "opening_pivot": "medium",
+        "empty_grandiosity": "low",
+        "mechanical_connectors": "low",
+        "structure_boilerplate": "medium",
+        "quality_vs_ideal": "good",
+        "evidence": "It still pivots via 'For a long while, I bought into it completely. But I've come to see a hard truth'; grandiosity is restrained because claims stay concrete ('Most months I'll go back to about 30 of them'); connectors are conversational ('Early on', 'That plan fell apart fast', 'Right now'); the four-part essay arc remains visible but sentence rhythm and diction are varied enough to feel natural."
+      }
+    }
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "name": "deslop-mcp",
+  "version": "0.1.0",
+  "description": "去 AI 味 MCP：文本去 AI 痕迹、AI 写作特征分析与润色报告、提示词去味字段注入（带事实保真守卫）",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-writing",
+    "humanize",
+    "writing",
+    "prompt-engineering",
+    "deslop"
+  ],
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "bin": {
+    "deslop-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flyingludens/deslop-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flyingludens/deslop-mcp/issues"
+  },
+  "homepage": "https://github.com/flyingludens/deslop-mcp#readme",
+  "engines": {
+    "node": ">=20.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --import tsx --test --test-force-exit --test-concurrency=4 tests/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.3.5"
+  },
+  "optionalDependencies": {
+    "@node-rs/jieba": "^2.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

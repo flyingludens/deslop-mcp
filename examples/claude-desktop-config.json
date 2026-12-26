@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "deslop": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/deslop-mcp/dist/index.js"],
+      "env": {
+        "DESLOP_LLM_BASE_URL": "http://127.0.0.1:3425/v1",
+        "DESLOP_LLM_MODEL": "auto/glm-5.3-flash",
+        "DESLOP_LLM_API_KEY": "YOUR_API_KEY_OR_LOCAL_GATEWAY_TOKEN",
+        "DESLOP_LLM_TIMEOUT_MS": "180000"
+      }
+    }
+  }
+}

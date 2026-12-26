@@ -1,0 +1,30 @@
+# DeepSeek Harness (DSH) profile 配置片段
+# 追加到 ~/.dsh/profiles/<你的 profile 名>/cordis.patch.yml 的顶层 YAML 数组里（不要覆盖整个文件）。
+#
+# 与 Claude Desktop 不同的四点：
+# 1) DSH 用 Cordis patch 列表：每条以 `- id:` + `name: '@deepseek-ai/dsh-mcp-client'` + `config:` 描述；
+# 2) 工具名会带前缀，例如 `mcp__deslop__humanize_text`；
+# 3) DSH 的 MCP 客户端不支持 MCP prompts 模板，也不向 MCP server 提供 sampling 能力；
+#    因此 `engine="auto"` 会返回 `local+brief`：请先执行本地清理稿里的 `brief.readyToUsePrompt` 由当前模型改写，
+#    再调 `mcp__deslop__verify_rewrite` 验收，验收通过后再把成稿给用户。
+#    若配置了下方 DESLOP_LLM_* 环境变量，也可以直接让工具传 `engine="llm"` 直连 API 一步出稿。
+# 4) `toolCallTimeoutMs` 默认只有 60000（60 秒），跑 LLM 分块改写很容易超时被客户端中断，这里显式调到 300000。
+# 5) stdio 子进程会剥离父进程环境变量里名字含 KEY / PASSWORD / SECRET / TOKEN 及 DSH_* 的项，
+#    所以 `env` 里显式写给本 MCP 的 DESLOP_LLM_* 会保留；引用外部变量需用 !!js 表达式在启动时求值。
+
+- id: mcp-deslop
+  name: '@deepseek-ai/dsh-mcp-client'
+  config:
+    serverName: deslop
+    transport: stdio
+    command: node
+    args:
+      - /ABSOLUTE/PATH/TO/deslop-mcp/dist/index.js
+    toolCallTimeoutMs: 300000
+    startupTimeoutMs: 30000
+    env:
+      DESLOP_LLM_BASE_URL: 'http://127.0.0.1:3425/v1'
+      DESLOP_LLM_MODEL: 'auto/glm-5.3-flash'
+      # 本机免鉴权网关可留空字符串；公网 API 用 !!js process.env.YOUR_KEY_ENV 注入
+      DESLOP_LLM_API_KEY: ''
+      DESLOP_LLM_TIMEOUT_MS: '180000'
